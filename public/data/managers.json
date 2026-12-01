@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T20:44:02.252Z",
+  "updated_at": "2026-12-01T13:47:31.730Z",
   "managers": {
     "451": {
       "id": 2039,
@@ -9,18 +9,18 @@
       "tactical_profile": "balanced",
       "preferred_formation": "4-3-3",
       "current_team_id": 451,
-      "matches_total": 21,
-      "wins": 7,
-      "draws": 8,
+      "matches_total": 23,
+      "wins": 8,
+      "draws": 9,
       "losses": 6,
-      "win_pct": 33.3,
-      "avg_goals_scored": 1.19,
-      "avg_goals_conceded": 1.24,
+      "win_pct": 34.8,
+      "avg_goals_scored": 1.22,
+      "avg_goals_conceded": 1.13,
       "avg_possession": 61.07,
-      "clean_sheet_pct": 42.9,
-      "btts_pct": 42.9,
-      "over_25_pct": 38.1,
-      "stats_updated_at": "2026-11-23T23:31:47.529521+00:00"
+      "clean_sheet_pct": 47.8,
+      "btts_pct": 39.1,
+      "over_25_pct": 39.1,
+      "stats_updated_at": "2026-11-30T23:31:41.864163+00:00"
     },
     "452": {
       "id": 87,
@@ -41,7 +41,7 @@
       "clean_sheet_pct": 37.5,
       "btts_pct": 37.5,
       "over_25_pct": 25,
-      "stats_updated_at": "2026-11-23T23:31:02.919721+00:00"
+      "stats_updated_at": "2026-11-30T23:30:56.332003+00:00"
     },
     "453": {
       "id": 105,
@@ -62,28 +62,28 @@
       "clean_sheet_pct": 26.1,
       "btts_pct": 52.2,
       "over_25_pct": 47.8,
-      "stats_updated_at": "2026-11-23T23:31:36.468270+00:00"
+      "stats_updated_at": "2026-11-30T23:31:30.934132+00:00"
     },
     "455": {
       "id": 130,
       "name": "Jesse Marsch",
       "short_name": "J. Marsch",
       "country": "USA",
-      "tactical_profile": "balanced",
+      "tactical_profile": "defensive",
       "preferred_formation": "4-4-2",
       "current_team_id": 455,
-      "matches_total": 38,
-      "wins": 19,
-      "draws": 12,
+      "matches_total": 40,
+      "wins": 20,
+      "draws": 13,
       "losses": 7,
       "win_pct": 50,
-      "avg_goals_scored": 1.5,
-      "avg_goals_conceded": 0.76,
+      "avg_goals_scored": 1.48,
+      "avg_goals_conceded": 0.75,
       "avg_possession": 53.55,
       "clean_sheet_pct": 50,
-      "btts_pct": 34.2,
-      "over_25_pct": 34.2,
-      "stats_updated_at": "2026-11-23T23:31:10.162515+00:00"
+      "btts_pct": 35,
+      "over_25_pct": 35,
+      "stats_updated_at": "2026-11-30T23:31:01.813359+00:00"
     },
     "458": {
       "id": 90,
@@ -104,7 +104,7 @@
       "clean_sheet_pct": 43.2,
       "btts_pct": 40.5,
       "over_25_pct": 40.5,
-      "stats_updated_at": "2026-11-23T23:30:59.172282+00:00"
+      "stats_updated_at": "2026-11-30T23:30:53.501254+00:00"
     },
     "459": {
       "id": 571,
@@ -125,7 +125,7 @@
       "clean_sheet_pct": 48.6,
       "btts_pct": 35.1,
       "over_25_pct": 37.8,
-      "stats_updated_at": "2026-11-23T23:32:05.590961+00:00"
+      "stats_updated_at": "2026-11-30T23:31:56.683598+00:00"
     },
     "461": {
       "id": 570,
@@ -146,7 +146,7 @@
       "clean_sheet_pct": 25,
       "btts_pct": 55.6,
       "over_25_pct": 69.4,
-      "stats_updated_at": "2026-11-23T23:31:15.766899+00:00"
+      "stats_updated_at": "2026-11-30T23:31:11.010651+00:00"
     },
     "462": {
       "id": 78,
@@ -167,7 +167,7 @@
       "clean_sheet_pct": 37.8,
       "btts_pct": 56.8,
       "over_25_pct": 54.1,
-      "stats_updated_at": "2026-11-23T23:31:36.286643+00:00"
+      "stats_updated_at": "2026-11-30T23:31:30.715390+00:00"
     },
     "463": {
       "id": 127,
@@ -188,7 +188,7 @@
       "clean_sheet_pct": 35,
       "btts_pct": 55,
       "over_25_pct": 55,
-      "stats_updated_at": "2026-11-23T23:30:28.529172+00:00"
+      "stats_updated_at": "2026-11-30T23:30:29.330213+00:00"
     },
     "464": {
       "id": 89,
@@ -199,17 +199,17 @@
       "preferred_formation": "4-2-3-1",
       "current_team_id": 464,
       "matches_total": 36,
-      "wins": 26,
+      "wins": 25,
       "draws": 8,
-      "losses": 2,
-      "win_pct": 72.2,
-      "avg_goals_scored": 2,
-      "avg_goals_conceded": 0.44,
+      "losses": 3,
+      "win_pct": 69.4,
+      "avg_goals_scored": 1.92,
+      "avg_goals_conceded": 0.47,
       "avg_possession": 61.07,
-      "clean_sheet_pct": 63.9,
+      "clean_sheet_pct": 61.1,
       "btts_pct": 30.6,
-      "over_25_pct": 36.1,
-      "stats_updated_at": "2026-11-23T23:31:35.406140+00:00"
+      "over_25_pct": 33.3,
+      "stats_updated_at": "2026-11-30T23:31:30.001901+00:00"
     },
     "465": {
       "id": 3573,
@@ -219,18 +219,18 @@
       "tactical_profile": "attacking",
       "preferred_formation": "4-2-3-1",
       "current_team_id": 465,
-      "matches_total": 20,
-      "wins": 14,
+      "matches_total": 22,
+      "wins": 16,
       "draws": 2,
       "losses": 4,
-      "win_pct": 70,
-      "avg_goals_scored": 2.55,
-      "avg_goals_conceded": 1.35,
-      "avg_possession": 54.05,
-      "clean_sheet_pct": 45,
-      "btts_pct": 40,
-      "over_25_pct": 70,
-      "stats_updated_at": "2026-11-23T23:30:36.876516+00:00"
+      "win_pct": 72.7,
+      "avg_goals_scored": 2.77,
+      "avg_goals_conceded": 1.27,
+      "avg_possession": 54.57,
+      "clean_sheet_pct": 45.5,
+      "btts_pct": 40.9,
+      "over_25_pct": 72.7,
+      "stats_updated_at": "2026-11-30T23:30:37.283575+00:00"
     },
     "466": {
       "id": 437,
@@ -251,7 +251,7 @@
       "clean_sheet_pct": 25.5,
       "btts_pct": 61.8,
       "over_25_pct": 67.3,
-      "stats_updated_at": "2026-11-23T23:31:55.876709+00:00"
+      "stats_updated_at": "2026-11-30T23:31:50.068034+00:00"
     },
     "467": {
       "id": 51,
@@ -272,7 +272,7 @@
       "clean_sheet_pct": 35.7,
       "btts_pct": 57.1,
       "over_25_pct": 64.3,
-      "stats_updated_at": "2026-11-23T23:31:15.850893+00:00"
+      "stats_updated_at": "2026-11-30T23:31:11.089264+00:00"
     },
     "468": {
       "id": 1562,
@@ -293,7 +293,7 @@
       "clean_sheet_pct": 48.4,
       "btts_pct": 41.9,
       "over_25_pct": 48.4,
-      "stats_updated_at": "2026-11-23T23:30:40.110771+00:00"
+      "stats_updated_at": "2026-11-30T23:30:39.479975+00:00"
     },
     "469": {
       "id": 102,
@@ -314,7 +314,7 @@
       "clean_sheet_pct": 26.7,
       "btts_pct": 66.7,
       "over_25_pct": 66.7,
-      "stats_updated_at": "2026-11-23T23:31:52.952273+00:00"
+      "stats_updated_at": "2026-11-30T23:31:47.158856+00:00"
     },
     "470": {
       "id": 109,
@@ -335,7 +335,7 @@
       "clean_sheet_pct": 51.3,
       "btts_pct": 43.6,
       "over_25_pct": 64.1,
-      "stats_updated_at": "2026-11-23T23:30:59.692694+00:00"
+      "stats_updated_at": "2026-11-30T23:30:53.909365+00:00"
     },
     "471": {
       "id": 96,
@@ -356,7 +356,7 @@
       "clean_sheet_pct": 45,
       "btts_pct": 45,
       "over_25_pct": 50,
-      "stats_updated_at": "2026-11-23T23:30:45.277576+00:00"
+      "stats_updated_at": "2026-11-30T23:30:42.613164+00:00"
     },
     "472": {
       "id": 3979,
@@ -377,7 +377,7 @@
       "clean_sheet_pct": 55.6,
       "btts_pct": 33.3,
       "over_25_pct": 11.1,
-      "stats_updated_at": "2026-11-23T23:31:24.305853+00:00"
+      "stats_updated_at": "2026-11-30T23:31:20.118739+00:00"
     },
     "474": {
       "id": 555,
@@ -398,7 +398,7 @@
       "clean_sheet_pct": 61.1,
       "btts_pct": 22.2,
       "over_25_pct": 38.9,
-      "stats_updated_at": "2026-11-23T23:31:35.502857+00:00"
+      "stats_updated_at": "2026-11-30T23:31:30.085659+00:00"
     },
     "475": {
       "id": 116,
@@ -419,7 +419,7 @@
       "clean_sheet_pct": 51.2,
       "btts_pct": 48.8,
       "over_25_pct": 68.3,
-      "stats_updated_at": "2026-11-23T23:31:21.805355+00:00"
+      "stats_updated_at": "2026-11-30T23:31:17.680842+00:00"
     },
     "476": {
       "id": 4125,
@@ -440,7 +440,7 @@
       "clean_sheet_pct": 60,
       "btts_pct": 40,
       "over_25_pct": 40,
-      "stats_updated_at": "2026-11-23T23:31:03.447680+00:00"
+      "stats_updated_at": "2026-11-30T23:30:56.476222+00:00"
     },
     "477": {
       "id": 3035,
@@ -461,7 +461,7 @@
       "clean_sheet_pct": 28.6,
       "btts_pct": 57.1,
       "over_25_pct": 57.1,
-      "stats_updated_at": "2026-11-23T23:31:26.904329+00:00"
+      "stats_updated_at": "2026-11-30T23:31:23.193083+00:00"
     },
     "478": {
       "id": 4887,
@@ -482,7 +482,7 @@
       "clean_sheet_pct": 75,
       "btts_pct": 16.7,
       "over_25_pct": 25,
-      "stats_updated_at": "2026-11-23T23:30:18.476002+00:00"
+      "stats_updated_at": "2026-11-30T23:30:19.466173+00:00"
     },
     "479": {
       "id": 188,
@@ -503,7 +503,7 @@
       "clean_sheet_pct": 42.9,
       "btts_pct": 40.5,
       "over_25_pct": 38.1,
-      "stats_updated_at": "2026-11-23T23:30:55.696612+00:00"
+      "stats_updated_at": "2026-11-30T23:30:50.036558+00:00"
     },
     "480": {
       "id": 3978,
@@ -513,18 +513,18 @@
       "tactical_profile": "attacking",
       "preferred_formation": "4-3-3",
       "current_team_id": 480,
-      "matches_total": 9,
+      "matches_total": 10,
       "wins": 6,
-      "draws": 1,
+      "draws": 2,
       "losses": 2,
-      "win_pct": 66.7,
-      "avg_goals_scored": 2.44,
-      "avg_goals_conceded": 1.33,
+      "win_pct": 60,
+      "avg_goals_scored": 2.3,
+      "avg_goals_conceded": 1.3,
       "avg_possession": 52.56,
-      "clean_sheet_pct": 33.3,
-      "btts_pct": 66.7,
-      "over_25_pct": 77.8,
-      "stats_updated_at": "2026-11-23T23:30:41.042277+00:00"
+      "clean_sheet_pct": 30,
+      "btts_pct": 70,
+      "over_25_pct": 70,
+      "stats_updated_at": "2026-11-30T23:30:40.179593+00:00"
     },
     "481": {
       "id": 63,
@@ -545,7 +545,7 @@
       "clean_sheet_pct": 47.2,
       "btts_pct": 47.2,
       "over_25_pct": 52.8,
-      "stats_updated_at": "2026-11-23T23:30:19.005362+00:00"
+      "stats_updated_at": "2026-11-30T23:30:20.138679+00:00"
     },
     "482": {
       "id": 578,
@@ -555,18 +555,18 @@
       "tactical_profile": "attacking",
       "preferred_formation": "4-2-3-1",
       "current_team_id": 482,
-      "matches_total": 25,
+      "matches_total": 27,
       "wins": 10,
-      "draws": 4,
-      "losses": 11,
-      "win_pct": 40,
-      "avg_goals_scored": 2.28,
-      "avg_goals_conceded": 1.32,
+      "draws": 5,
+      "losses": 12,
+      "win_pct": 37,
+      "avg_goals_scored": 2.15,
+      "avg_goals_conceded": 1.37,
       "avg_possession": 39.92,
-      "clean_sheet_pct": 36,
-      "btts_pct": 44,
-      "over_25_pct": 72,
-      "stats_updated_at": "2026-11-23T23:30:36.512426+00:00"
+      "clean_sheet_pct": 33.3,
+      "btts_pct": 44.4,
+      "over_25_pct": 70.4,
+      "stats_updated_at": "2026-11-30T23:30:37.050218+00:00"
     },
     "483": {
       "id": 104,
@@ -587,7 +587,7 @@
       "clean_sheet_pct": 27.3,
       "btts_pct": 57.6,
       "over_25_pct": 51.5,
-      "stats_updated_at": "2026-11-23T23:31:48.037622+00:00"
+      "stats_updated_at": "2026-11-30T23:31:42.314490+00:00"
     },
     "484": {
       "id": 67,
@@ -608,7 +608,7 @@
       "clean_sheet_pct": 53.8,
       "btts_pct": 30.8,
       "over_25_pct": 30.8,
-      "stats_updated_at": "2026-11-23T23:32:13.590632+00:00"
+      "stats_updated_at": "2026-11-30T23:32:02.698883+00:00"
     },
     "485": {
       "id": 32,
@@ -629,7 +629,7 @@
       "clean_sheet_pct": 44.1,
       "btts_pct": 50,
       "over_25_pct": 58.8,
-      "stats_updated_at": "2026-11-23T23:30:40.322132+00:00"
+      "stats_updated_at": "2026-11-30T23:30:39.714874+00:00"
     },
     "486": {
       "id": 112,
@@ -640,17 +640,17 @@
       "preferred_formation": "4-3-3",
       "current_team_id": 486,
       "matches_total": 18,
-      "wins": 10,
+      "wins": 11,
       "draws": 3,
-      "losses": 5,
-      "win_pct": 55.6,
-      "avg_goals_scored": 2,
-      "avg_goals_conceded": 1.11,
+      "losses": 4,
+      "win_pct": 61.1,
+      "avg_goals_scored": 2.06,
+      "avg_goals_conceded": 0.94,
       "avg_possession": 59.33,
-      "clean_sheet_pct": 44.4,
+      "clean_sheet_pct": 50,
       "btts_pct": 50,
-      "over_25_pct": 66.7,
-      "stats_updated_at": "2026-11-23T23:31:42.414894+00:00"
+      "over_25_pct": 61.1,
+      "stats_updated_at": "2026-11-30T23:31:36.922105+00:00"
     },
     "488": {
       "id": 77,
@@ -671,7 +671,7 @@
       "clean_sheet_pct": 28.1,
       "btts_pct": 71.9,
       "over_25_pct": 81.2,
-      "stats_updated_at": "2026-11-23T23:31:57.761921+00:00"
+      "stats_updated_at": "2026-11-30T23:31:51.709884+00:00"
     },
     "489": {
       "id": 124,
@@ -692,7 +692,7 @@
       "clean_sheet_pct": 63.6,
       "btts_pct": 29.5,
       "over_25_pct": 50,
-      "stats_updated_at": "2026-11-23T23:31:20.795649+00:00"
+      "stats_updated_at": "2026-11-30T23:31:16.628379+00:00"
     },
     "490": {
       "id": 3877,
@@ -713,7 +713,7 @@
       "clean_sheet_pct": 41.2,
       "btts_pct": 58.8,
       "over_25_pct": 70.6,
-      "stats_updated_at": "2026-11-23T23:30:26.433762+00:00"
+      "stats_updated_at": "2026-11-30T23:30:27.068704+00:00"
     },
     "491": {
       "id": 197,
@@ -734,7 +734,7 @@
       "clean_sheet_pct": 46.3,
       "btts_pct": 53.7,
       "over_25_pct": 65.9,
-      "stats_updated_at": "2026-11-23T23:31:13.443663+00:00"
+      "stats_updated_at": "2026-11-30T23:31:08.150211+00:00"
     },
     "493": {
       "id": 108,
@@ -755,7 +755,7 @@
       "clean_sheet_pct": 53.7,
       "btts_pct": 43.9,
       "over_25_pct": 58.5,
-      "stats_updated_at": "2026-11-23T23:32:01.715489+00:00"
+      "stats_updated_at": "2026-11-30T23:31:55.187616+00:00"
     },
     "494": {
       "id": 2069,
@@ -776,7 +776,7 @@
       "clean_sheet_pct": 0,
       "btts_pct": 83.3,
       "over_25_pct": 100,
-      "stats_updated_at": "2026-11-23T23:31:57.525081+00:00"
+      "stats_updated_at": "2026-11-30T23:31:51.507542+00:00"
     },
     "495": {
       "id": 838,
@@ -797,7 +797,7 @@
       "clean_sheet_pct": 23.1,
       "btts_pct": 53.8,
       "over_25_pct": 46.2,
-      "stats_updated_at": "2026-11-23T23:30:29.211612+00:00"
+      "stats_updated_at": "2026-11-30T23:30:30.074672+00:00"
     },
     "496": {
       "id": 88,
@@ -818,7 +818,7 @@
       "clean_sheet_pct": 27.5,
       "btts_pct": 57.5,
       "over_25_pct": 42.5,
-      "stats_updated_at": "2026-11-23T23:32:00.699381+00:00"
+      "stats_updated_at": "2026-11-30T23:31:54.563175+00:00"
     },
     "497": {
       "id": 575,
@@ -839,7 +839,7 @@
       "clean_sheet_pct": 42.1,
       "btts_pct": 50,
       "over_25_pct": 55.3,
-      "stats_updated_at": "2026-11-23T23:30:48.612990+00:00"
+      "stats_updated_at": "2026-11-30T23:30:44.353883+00:00"
     },
     "498": {
       "id": 31,
@@ -860,7 +860,7 @@
       "clean_sheet_pct": 50,
       "btts_pct": 40.5,
       "over_25_pct": 45.2,
-      "stats_updated_at": "2026-11-23T23:31:37.471185+00:00"
+      "stats_updated_at": "2026-11-30T23:31:31.943708+00:00"
     },
     "648": {
       "id": 583,
@@ -881,7 +881,7 @@
       "clean_sheet_pct": 43.2,
       "btts_pct": 43.2,
       "over_25_pct": 24.3,
-      "stats_updated_at": "2026-11-23T23:31:55.776632+00:00"
+      "stats_updated_at": "2026-11-30T23:31:49.981878+00:00"
     },
     "731": {
       "id": 574,
@@ -902,7 +902,7 @@
       "clean_sheet_pct": 16.7,
       "btts_pct": 66.7,
       "over_25_pct": 66.7,
-      "stats_updated_at": "2026-11-23T23:30:57.814481+00:00"
+      "stats_updated_at": "2026-11-30T23:30:52.052921+00:00"
     },
     "930": {
       "id": 579,
@@ -923,7 +923,7 @@
       "clean_sheet_pct": 29.2,
       "btts_pct": 66.7,
       "over_25_pct": 66.7,
-      "stats_updated_at": "2026-11-23T23:31:35.148166+00:00"
+      "stats_updated_at": "2026-11-30T23:31:29.731560+00:00"
     },
     "931": {
       "id": 580,
@@ -944,7 +944,7 @@
       "clean_sheet_pct": 23.3,
       "btts_pct": 66.7,
       "over_25_pct": 50,
-      "stats_updated_at": "2026-11-23T23:31:56.067230+00:00"
+      "stats_updated_at": "2026-11-30T23:31:50.285675+00:00"
     },
     "932": {
       "id": 428,
@@ -965,7 +965,7 @@
       "clean_sheet_pct": 0,
       "btts_pct": 100,
       "over_25_pct": 100,
-      "stats_updated_at": "2026-11-23T23:31:56.148789+00:00"
+      "stats_updated_at": "2026-11-30T23:31:50.384010+00:00"
     },
     "933": {
       "id": 582,
@@ -986,7 +986,7 @@
       "clean_sheet_pct": 45.2,
       "btts_pct": 41.9,
       "over_25_pct": 45.2,
-      "stats_updated_at": "2026-11-23T23:30:57.774837+00:00"
+      "stats_updated_at": "2026-11-30T23:30:52.009545+00:00"
     }
   }
 }
