@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:44:38.770Z",
+  "updated_at": "2026-12-04T10:04:21.338Z",
   "managers": {
     "451": {
       "id": 2039,
@@ -20,6 +20,60 @@
       "clean_sheet_pct": 47.8,
       "btts_pct": 39.1,
       "over_25_pct": 39.1,
+      "over_15_pct": 69.6,
+      "fail_to_score_pct": 26.1,
+      "avg_goals_scored_1h": 0.48,
+      "avg_goals_conceded_1h": 0.35,
+      "avg_shots": 12.27,
+      "avg_shots_on_target": 4.07,
+      "avg_xg_for": 1.38,
+      "avg_xg_against": 0.75,
+      "avg_corners": 4.86,
+      "avg_fouls": 13.42,
+      "avg_yellow_cards": 2.04,
+      "avg_red_cards": 0.09,
+      "formations_used": {
+        "4-3-3": 12,
+        "4-4-2": 2,
+        "4-1-4-1": 1,
+        "4-2-3-1": 7,
+        "4-4-1-1": 1
+      },
+      "team_style": "possession",
+      "discipline": "neutral",
+      "pressing_intensity": 0.646,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.132
+        },
+        {
+          "rank": 2,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.12
+        },
+        {
+          "rank": 3,
+          "code": "total_football",
+          "name": "Total Football",
+          "category": "possession",
+          "score": 0.085
+        },
+        {
+          "rank": 4,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.074
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:13.431658+00:00",
       "stats_updated_at": "2026-11-30T23:31:41.864163+00:00"
     },
     "452": {
@@ -41,6 +95,62 @@
       "clean_sheet_pct": 37.5,
       "btts_pct": 37.5,
       "over_25_pct": 25,
+      "over_15_pct": 62.5,
+      "fail_to_score_pct": 43.8,
+      "avg_goals_scored_1h": 0.38,
+      "avg_goals_conceded_1h": 0.38,
+      "avg_shots": 12.11,
+      "avg_shots_on_target": 4.22,
+      "avg_xg_for": 0.55,
+      "avg_xg_against": 0.95,
+      "avg_corners": 3.44,
+      "avg_fouls": 11.67,
+      "avg_yellow_cards": 1.56,
+      "avg_red_cards": 0.19,
+      "formations_used": {
+        "4-3-3": 1,
+        "4-4-2": 2,
+        "5-3-2": 1,
+        "5-4-1": 1,
+        "3-4-2-1": 1,
+        "4-2-2-2": 1,
+        "4-2-3-1": 9
+      },
+      "team_style": "possession",
+      "discipline": "neutral",
+      "pressing_intensity": 0.545,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.093
+        },
+        {
+          "rank": 2,
+          "code": "inverted_fb",
+          "name": "Inverted Fullbacks",
+          "category": "possession",
+          "score": 0.092
+        },
+        {
+          "rank": 3,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.07
+        },
+        {
+          "rank": 4,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.064
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:09.579644+00:00",
       "stats_updated_at": "2026-11-30T23:30:56.332003+00:00"
     },
     "453": {
@@ -62,6 +172,59 @@
       "clean_sheet_pct": 26.1,
       "btts_pct": 52.2,
       "over_25_pct": 47.8,
+      "over_15_pct": 78.3,
+      "fail_to_score_pct": 26.1,
+      "avg_goals_scored_1h": 0.61,
+      "avg_goals_conceded_1h": 0.35,
+      "avg_shots": 12.33,
+      "avg_shots_on_target": 4.33,
+      "avg_xg_for": 1.75,
+      "avg_xg_against": 0.91,
+      "avg_corners": 5.33,
+      "avg_fouls": 9.33,
+      "avg_yellow_cards": 1.39,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "4-3-3": 2,
+        "4-4-2": 3,
+        "3-4-2-1": 7,
+        "4-2-3-1": 11
+      },
+      "team_style": "fan",
+      "discipline": "soft",
+      "pressing_intensity": 0.432,
+      "defensive_line": "low",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "chaos_ball",
+          "name": "Chaos Ball",
+          "category": "fan",
+          "score": 0.383
+        },
+        {
+          "rank": 2,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.084
+        },
+        {
+          "rank": 3,
+          "code": "chaos_football",
+          "name": "Chaos Football",
+          "category": "pressing",
+          "score": 0.064
+        },
+        {
+          "rank": 4,
+          "code": "false_9",
+          "name": "False 9 System",
+          "category": "possession",
+          "score": 0.045
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:12.445690+00:00",
       "stats_updated_at": "2026-11-30T23:31:30.934132+00:00"
     },
     "455": {
@@ -83,6 +246,60 @@
       "clean_sheet_pct": 50,
       "btts_pct": 35,
       "over_25_pct": 35,
+      "over_15_pct": 65,
+      "fail_to_score_pct": 30,
+      "avg_goals_scored_1h": 0.75,
+      "avg_goals_conceded_1h": 0.23,
+      "avg_shots": 12.97,
+      "avg_shots_on_target": 4.55,
+      "avg_xg_for": 1.63,
+      "avg_xg_against": 0.93,
+      "avg_corners": 7,
+      "avg_fouls": 14.69,
+      "avg_yellow_cards": 2.33,
+      "avg_red_cards": 0.12,
+      "formations_used": {
+        "4-4-2": 28,
+        "5-3-2": 1,
+        "4-1-3-2": 1,
+        "4-2-2-2": 1,
+        "4-2-3-1": 9
+      },
+      "team_style": "pressing",
+      "discipline": "neutral",
+      "pressing_intensity": 0.703,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "gegenpressing",
+          "name": "Gegenpressing",
+          "category": "pressing",
+          "score": 0.08
+        },
+        {
+          "rank": 2,
+          "code": "high_press",
+          "name": "High Press",
+          "category": "pressing",
+          "score": 0.064
+        },
+        {
+          "rank": 3,
+          "code": "man_press",
+          "name": "Man-Oriented Press",
+          "category": "pressing",
+          "score": 0.06
+        },
+        {
+          "rank": 4,
+          "code": "cross_pray",
+          "name": "Cross & Pray",
+          "category": "wide",
+          "score": 0.054
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:10.050234+00:00",
       "stats_updated_at": "2026-11-30T23:31:01.813359+00:00"
     },
     "458": {
@@ -104,6 +321,63 @@
       "clean_sheet_pct": 43.2,
       "btts_pct": 40.5,
       "over_25_pct": 40.5,
+      "over_15_pct": 51.4,
+      "fail_to_score_pct": 32.4,
+      "avg_goals_scored_1h": 0.41,
+      "avg_goals_conceded_1h": 0.59,
+      "avg_shots": 10.69,
+      "avg_shots_on_target": 3.8,
+      "avg_xg_for": 0.47,
+      "avg_xg_against": 0.57,
+      "avg_corners": 3.97,
+      "avg_fouls": 13.5,
+      "avg_yellow_cards": 2.03,
+      "avg_red_cards": 0.14,
+      "formations_used": {
+        "3-4-3": 2,
+        "4-3-3": 4,
+        "4-4-2": 14,
+        "5-3-2": 1,
+        "5-4-1": 2,
+        "4-2-2-2": 1,
+        "4-2-3-1": 12,
+        "4-4-1-1": 1
+      },
+      "team_style": "fan",
+      "discipline": "neutral",
+      "pressing_intensity": 0.554,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "terrorist_fb",
+          "name": "Terrorist Football",
+          "category": "fan",
+          "score": 0.22
+        },
+        {
+          "rank": 2,
+          "code": "park_the_bus",
+          "name": "Park the Bus",
+          "category": "defensive",
+          "score": 0.147
+        },
+        {
+          "rank": 3,
+          "code": "low_block",
+          "name": "Low Block",
+          "category": "defensive",
+          "score": 0.13
+        },
+        {
+          "rank": 4,
+          "code": "anti_football",
+          "name": "Anti-Football",
+          "category": "defensive",
+          "score": 0.072
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:09.314424+00:00",
       "stats_updated_at": "2026-11-30T23:30:53.501254+00:00"
     },
     "459": {
@@ -125,6 +399,63 @@
       "clean_sheet_pct": 48.6,
       "btts_pct": 35.1,
       "over_25_pct": 37.8,
+      "over_15_pct": 70.3,
+      "fail_to_score_pct": 24.3,
+      "avg_goals_scored_1h": 0.84,
+      "avg_goals_conceded_1h": 0.32,
+      "avg_shots": 7.86,
+      "avg_shots_on_target": 2.57,
+      "avg_xg_for": 0.72,
+      "avg_xg_against": 1.32,
+      "avg_corners": 3.36,
+      "avg_fouls": 12.2,
+      "avg_yellow_cards": 1.41,
+      "avg_red_cards": 0.05,
+      "formations_used": {
+        "3-4-3": 1,
+        "4-3-3": 4,
+        "4-4-2": 3,
+        "5-4-1": 12,
+        "3-1-4-2": 1,
+        "3-4-2-1": 11,
+        "4-2-3-1": 3,
+        "4-4-1-1": 2
+      },
+      "team_style": "fan",
+      "discipline": "neutral",
+      "pressing_intensity": 0.167,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "terrorist_fb",
+          "name": "Terrorist Football",
+          "category": "fan",
+          "score": 0.239
+        },
+        {
+          "rank": 2,
+          "code": "set_piece",
+          "name": "Set-Piece Reliant",
+          "category": "defensive",
+          "score": 0.175
+        },
+        {
+          "rank": 3,
+          "code": "park_the_bus",
+          "name": "Park the Bus",
+          "category": "defensive",
+          "score": 0.103
+        },
+        {
+          "rank": 4,
+          "code": "low_block",
+          "name": "Low Block",
+          "category": "defensive",
+          "score": 0.086
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:15.156083+00:00",
       "stats_updated_at": "2026-11-30T23:31:56.683598+00:00"
     },
     "461": {
@@ -146,6 +477,67 @@
       "clean_sheet_pct": 25,
       "btts_pct": 55.6,
       "over_25_pct": 69.4,
+      "over_15_pct": 75,
+      "fail_to_score_pct": 27.8,
+      "avg_goals_scored_1h": 0.78,
+      "avg_goals_conceded_1h": 0.75,
+      "avg_shots": 6.6,
+      "avg_shots_on_target": 1.8,
+      "avg_xg_for": 0.46,
+      "avg_xg_against": 1.59,
+      "avg_corners": 2.8,
+      "avg_fouls": 11,
+      "avg_yellow_cards": 1.64,
+      "avg_red_cards": 0.14,
+      "formations_used": {
+        "3-5-2": 4,
+        "4-3-3": 9,
+        "4-4-2": 3,
+        "4-5-1": 1,
+        "5-4-1": 1,
+        "3-4-1-2": 2,
+        "3-4-2-1": 3,
+        "3-5-1-1": 2,
+        "4-2-2-2": 1,
+        "4-2-3-1": 7,
+        "4-3-1-2": 1,
+        "4-4-1-1": 2
+      },
+      "team_style": "defensive",
+      "discipline": "neutral",
+      "pressing_intensity": 0.482,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "park_the_bus",
+          "name": "Park the Bus",
+          "category": "defensive",
+          "score": 0.124
+        },
+        {
+          "rank": 2,
+          "code": "terrorist_fb",
+          "name": "Terrorist Football",
+          "category": "fan",
+          "score": 0.116
+        },
+        {
+          "rank": 3,
+          "code": "chaos_ball",
+          "name": "Chaos Ball",
+          "category": "fan",
+          "score": 0.066
+        },
+        {
+          "rank": 4,
+          "code": "inverted_fb",
+          "name": "Inverted Fullbacks",
+          "category": "possession",
+          "score": 0.061
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:10.686623+00:00",
       "stats_updated_at": "2026-11-30T23:31:11.010651+00:00"
     },
     "462": {
@@ -167,6 +559,64 @@
       "clean_sheet_pct": 37.8,
       "btts_pct": 56.8,
       "over_25_pct": 54.1,
+      "over_15_pct": 89.2,
+      "fail_to_score_pct": 16.2,
+      "avg_goals_scored_1h": 1.08,
+      "avg_goals_conceded_1h": 0.32,
+      "avg_shots": 13,
+      "avg_shots_on_target": 5.33,
+      "avg_xg_for": 1.49,
+      "avg_xg_against": 0.85,
+      "avg_corners": 4.93,
+      "avg_fouls": 10.89,
+      "avg_yellow_cards": 1.3,
+      "avg_red_cards": 0.03,
+      "formations_used": {
+        "3-4-3": 5,
+        "4-3-3": 5,
+        "4-4-2": 1,
+        "3-4-1-2": 1,
+        "3-4-2-1": 6,
+        "4-1-4-1": 2,
+        "4-2-3-1": 15,
+        "4-3-1-2": 1,
+        "4-4-1-1": 1
+      },
+      "team_style": "possession",
+      "discipline": "soft",
+      "pressing_intensity": 0.398,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.135
+        },
+        {
+          "rank": 2,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.117
+        },
+        {
+          "rank": 3,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.105
+        },
+        {
+          "rank": 4,
+          "code": "inverted_fb",
+          "name": "Inverted Fullbacks",
+          "category": "possession",
+          "score": 0.075
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:12.419311+00:00",
       "stats_updated_at": "2026-11-30T23:31:30.715390+00:00"
     },
     "463": {
@@ -188,6 +638,60 @@
       "clean_sheet_pct": 35,
       "btts_pct": 55,
       "over_25_pct": 55,
+      "over_15_pct": 77.5,
+      "fail_to_score_pct": 17.5,
+      "avg_goals_scored_1h": 1,
+      "avg_goals_conceded_1h": 0.47,
+      "avg_shots": 13.8,
+      "avg_shots_on_target": 5.2,
+      "avg_xg_for": 0.97,
+      "avg_xg_against": 0.38,
+      "avg_corners": 5.28,
+      "avg_fouls": 12.05,
+      "avg_yellow_cards": 1.77,
+      "avg_red_cards": 0.07,
+      "formations_used": {
+        "4-3-3": 11,
+        "4-4-2": 4,
+        "4-2-1-3": 1,
+        "4-2-2-2": 4,
+        "4-2-3-1": 20
+      },
+      "team_style": "possession",
+      "discipline": "neutral",
+      "pressing_intensity": 0.647,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.13
+        },
+        {
+          "rank": 2,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.124
+        },
+        {
+          "rank": 3,
+          "code": "inverted_fb",
+          "name": "Inverted Fullbacks",
+          "category": "possession",
+          "score": 0.087
+        },
+        {
+          "rank": 4,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.08
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:07.052134+00:00",
       "stats_updated_at": "2026-11-30T23:30:29.330213+00:00"
     },
     "464": {
@@ -209,6 +713,58 @@
       "clean_sheet_pct": 61.1,
       "btts_pct": 30.6,
       "over_25_pct": 33.3,
+      "over_15_pct": 75,
+      "fail_to_score_pct": 11.1,
+      "avg_goals_scored_1h": 0.78,
+      "avg_goals_conceded_1h": 0.08,
+      "avg_shots": 14.75,
+      "avg_shots_on_target": 5.57,
+      "avg_xg_for": 1.46,
+      "avg_xg_against": 0.67,
+      "avg_corners": 6.14,
+      "avg_fouls": 12.89,
+      "avg_yellow_cards": 1.17,
+      "avg_red_cards": 0.03,
+      "formations_used": {
+        "4-3-3": 10,
+        "4-1-4-1": 9,
+        "4-2-3-1": 15
+      },
+      "team_style": "possession",
+      "discipline": "soft",
+      "pressing_intensity": 0.637,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.125
+        },
+        {
+          "rank": 2,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.112
+        },
+        {
+          "rank": 3,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.092
+        },
+        {
+          "rank": 4,
+          "code": "false_9",
+          "name": "False 9 System",
+          "category": "possession",
+          "score": 0.076
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:12.336115+00:00",
       "stats_updated_at": "2026-11-30T23:31:30.001901+00:00"
     },
     "465": {
@@ -230,6 +786,59 @@
       "clean_sheet_pct": 45.5,
       "btts_pct": 40.9,
       "over_25_pct": 72.7,
+      "over_15_pct": 90.9,
+      "fail_to_score_pct": 18.2,
+      "avg_goals_scored_1h": 1.09,
+      "avg_goals_conceded_1h": 0.68,
+      "avg_shots": 15.76,
+      "avg_shots_on_target": 6.14,
+      "avg_xg_for": 2,
+      "avg_xg_against": 1.07,
+      "avg_corners": 5,
+      "avg_fouls": 14.14,
+      "avg_yellow_cards": 1.55,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "4-3-3": 3,
+        "4-4-2": 10,
+        "4-2-1-3": 1,
+        "4-2-3-1": 8
+      },
+      "team_style": "fan",
+      "discipline": "neutral",
+      "pressing_intensity": 0.669,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "chaos_ball",
+          "name": "Chaos Ball",
+          "category": "fan",
+          "score": 0.446
+        },
+        {
+          "rank": 2,
+          "code": "chaos_football",
+          "name": "Chaos Football",
+          "category": "pressing",
+          "score": 0.106
+        },
+        {
+          "rank": 3,
+          "code": "vibes_fc",
+          "name": "Vibes FC",
+          "category": "fan",
+          "score": 0.042
+        },
+        {
+          "rank": 4,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.027
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:07.752954+00:00",
       "stats_updated_at": "2026-11-30T23:30:37.283575+00:00"
     },
     "466": {
@@ -251,6 +860,65 @@
       "clean_sheet_pct": 25.5,
       "btts_pct": 61.8,
       "over_25_pct": 67.3,
+      "over_15_pct": 74.5,
+      "fail_to_score_pct": 21.8,
+      "avg_goals_scored_1h": 0.65,
+      "avg_goals_conceded_1h": 0.67,
+      "avg_shots": 12.94,
+      "avg_shots_on_target": 4.64,
+      "avg_xg_for": 1.75,
+      "avg_xg_against": 1.52,
+      "avg_corners": 4.87,
+      "avg_fouls": 13.09,
+      "avg_yellow_cards": 2.11,
+      "avg_red_cards": 0.15,
+      "formations_used": {
+        "3-5-2": 3,
+        "4-3-3": 1,
+        "4-4-2": 3,
+        "5-4-1": 1,
+        "3-1-4-2": 4,
+        "3-4-1-2": 5,
+        "3-4-2-1": 21,
+        "4-2-2-2": 3,
+        "4-2-3-1": 12,
+        "4-3-1-2": 2
+      },
+      "team_style": "possession",
+      "discipline": "neutral",
+      "pressing_intensity": 0.564,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.052
+        },
+        {
+          "rank": 2,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.052
+        },
+        {
+          "rank": 3,
+          "code": "inverted_fb",
+          "name": "Inverted Fullbacks",
+          "category": "possession",
+          "score": 0.047
+        },
+        {
+          "rank": 4,
+          "code": "false_9",
+          "name": "False 9 System",
+          "category": "possession",
+          "score": 0.047
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:14.412042+00:00",
       "stats_updated_at": "2026-11-30T23:31:50.068034+00:00"
     },
     "467": {
@@ -272,6 +940,61 @@
       "clean_sheet_pct": 35.7,
       "btts_pct": 57.1,
       "over_25_pct": 64.3,
+      "over_15_pct": 92.9,
+      "fail_to_score_pct": 7.1,
+      "avg_goals_scored_1h": 1.11,
+      "avg_goals_conceded_1h": 0.46,
+      "avg_shots": 18.22,
+      "avg_shots_on_target": 6.89,
+      "avg_xg_for": 2.12,
+      "avg_xg_against": 0.8,
+      "avg_corners": 7.06,
+      "avg_fouls": 12.5,
+      "avg_yellow_cards": 1.82,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "4-3-3": 2,
+        "4-4-2": 1,
+        "3-4-2-1": 3,
+        "4-1-3-2": 1,
+        "4-2-3-1": 20,
+        "4-4-1-1": 1
+      },
+      "team_style": "possession",
+      "discipline": "neutral",
+      "pressing_intensity": 0.602,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.169
+        },
+        {
+          "rank": 2,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.161
+        },
+        {
+          "rank": 3,
+          "code": "total_football",
+          "name": "Total Football",
+          "category": "possession",
+          "score": 0.115
+        },
+        {
+          "rank": 4,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.102
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:10.697192+00:00",
       "stats_updated_at": "2026-11-30T23:31:11.089264+00:00"
     },
     "468": {
@@ -293,6 +1016,64 @@
       "clean_sheet_pct": 48.4,
       "btts_pct": 41.9,
       "over_25_pct": 48.4,
+      "over_15_pct": 74.2,
+      "fail_to_score_pct": 29,
+      "avg_goals_scored_1h": 0.81,
+      "avg_goals_conceded_1h": 0.58,
+      "avg_shots": 13.59,
+      "avg_shots_on_target": 5.21,
+      "avg_xg_for": 1.07,
+      "avg_xg_against": 1.12,
+      "avg_corners": 4.28,
+      "avg_fouls": 13.86,
+      "avg_yellow_cards": 1.68,
+      "avg_red_cards": 0.03,
+      "formations_used": {
+        "3-4-3": 4,
+        "3-5-2": 1,
+        "4-3-3": 5,
+        "4-4-2": 1,
+        "5-4-1": 3,
+        "3-3-1-3": 1,
+        "4-1-4-1": 1,
+        "4-2-3-1": 13,
+        "4-3-1-2": 1
+      },
+      "team_style": "fan",
+      "discipline": "neutral",
+      "pressing_intensity": 0.691,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "chaos_ball",
+          "name": "Chaos Ball",
+          "category": "fan",
+          "score": 0.225
+        },
+        {
+          "rank": 2,
+          "code": "chaos_football",
+          "name": "Chaos Football",
+          "category": "pressing",
+          "score": 0.09
+        },
+        {
+          "rank": 3,
+          "code": "low_block",
+          "name": "Low Block",
+          "category": "defensive",
+          "score": 0.056
+        },
+        {
+          "rank": 4,
+          "code": "man_press",
+          "name": "Man-Oriented Press",
+          "category": "pressing",
+          "score": 0.047
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:07.954953+00:00",
       "stats_updated_at": "2026-11-30T23:30:39.479975+00:00"
     },
     "469": {
@@ -314,6 +1095,58 @@
       "clean_sheet_pct": 26.7,
       "btts_pct": 66.7,
       "over_25_pct": 66.7,
+      "over_15_pct": 90,
+      "fail_to_score_pct": 10,
+      "avg_goals_scored_1h": 1,
+      "avg_goals_conceded_1h": 0.5,
+      "avg_shots": 14.27,
+      "avg_shots_on_target": 5.09,
+      "avg_xg_for": 1.86,
+      "avg_xg_against": 0.82,
+      "avg_corners": 5.55,
+      "avg_fouls": 10.55,
+      "avg_yellow_cards": 0.97,
+      "avg_red_cards": 0.1,
+      "formations_used": {
+        "4-3-3": 14,
+        "3-4-2-1": 1,
+        "4-2-3-1": 15
+      },
+      "team_style": "possession",
+      "discipline": "soft",
+      "pressing_intensity": 0.399,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.135
+        },
+        {
+          "rank": 2,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.13
+        },
+        {
+          "rank": 3,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.099
+        },
+        {
+          "rank": 4,
+          "code": "total_football",
+          "name": "Total Football",
+          "category": "possession",
+          "score": 0.073
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:13.949960+00:00",
       "stats_updated_at": "2026-11-30T23:31:47.158856+00:00"
     },
     "470": {
@@ -335,6 +1168,62 @@
       "clean_sheet_pct": 51.3,
       "btts_pct": 43.6,
       "over_25_pct": 64.1,
+      "over_15_pct": 79.5,
+      "fail_to_score_pct": 12.8,
+      "avg_goals_scored_1h": 1.03,
+      "avg_goals_conceded_1h": 0.33,
+      "avg_shots": 11.35,
+      "avg_shots_on_target": 4.82,
+      "avg_xg_for": 1.07,
+      "avg_xg_against": 0.87,
+      "avg_corners": 3.71,
+      "avg_fouls": 12.93,
+      "avg_yellow_cards": 0.97,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "3-4-3": 1,
+        "4-3-3": 1,
+        "3-4-2-1": 28,
+        "4-1-4-1": 1,
+        "4-2-2-2": 1,
+        "4-2-3-1": 6,
+        "4-3-2-1": 1
+      },
+      "team_style": "fan",
+      "discipline": "soft",
+      "pressing_intensity": 0.399,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "moments_fc",
+          "name": "Moments FC",
+          "category": "fan",
+          "score": 0.078
+        },
+        {
+          "rank": 2,
+          "code": "low_block",
+          "name": "Low Block",
+          "category": "defensive",
+          "score": 0.073
+        },
+        {
+          "rank": 3,
+          "code": "counter",
+          "name": "Counter-Attack",
+          "category": "counter",
+          "score": 0.063
+        },
+        {
+          "rank": 4,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.061
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:09.376376+00:00",
       "stats_updated_at": "2026-11-30T23:30:53.909365+00:00"
     },
     "471": {
@@ -356,6 +1245,61 @@
       "clean_sheet_pct": 45,
       "btts_pct": 45,
       "over_25_pct": 50,
+      "over_15_pct": 70,
+      "fail_to_score_pct": 10,
+      "avg_goals_scored_1h": 0.55,
+      "avg_goals_conceded_1h": 0.45,
+      "avg_shots": 13.33,
+      "avg_shots_on_target": 4,
+      "avg_xg_for": 1.67,
+      "avg_xg_against": 1.27,
+      "avg_corners": 6.17,
+      "avg_fouls": 11.92,
+      "avg_yellow_cards": 1.35,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "3-5-2": 1,
+        "4-3-3": 11,
+        "4-4-2": 3,
+        "4-1-4-1": 2,
+        "4-2-3-1": 2,
+        "4-4-1-1": 1
+      },
+      "team_style": "possession",
+      "discipline": "soft",
+      "pressing_intensity": 0.461,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.111
+        },
+        {
+          "rank": 2,
+          "code": "false_9",
+          "name": "False 9 System",
+          "category": "possession",
+          "score": 0.081
+        },
+        {
+          "rank": 3,
+          "code": "low_block",
+          "name": "Low Block",
+          "category": "defensive",
+          "score": 0.076
+        },
+        {
+          "rank": 4,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.075
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:08.243448+00:00",
       "stats_updated_at": "2026-11-30T23:30:42.613164+00:00"
     },
     "472": {
@@ -377,6 +1321,58 @@
       "clean_sheet_pct": 55.6,
       "btts_pct": 33.3,
       "over_25_pct": 11.1,
+      "over_15_pct": 77.8,
+      "fail_to_score_pct": 33.3,
+      "avg_goals_scored_1h": 0.56,
+      "avg_goals_conceded_1h": 0.22,
+      "avg_shots": 11.75,
+      "avg_shots_on_target": 4.11,
+      "avg_xg_for": 1.15,
+      "avg_xg_against": 0.98,
+      "avg_corners": 5.89,
+      "avg_fouls": 13,
+      "avg_yellow_cards": 2.11,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "4-3-3": 1,
+        "4-4-2": 6,
+        "4-2-3-1": 2
+      },
+      "team_style": "possession",
+      "discipline": "neutral",
+      "pressing_intensity": 0.632,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.093
+        },
+        {
+          "rank": 2,
+          "code": "set_piece",
+          "name": "Set-Piece Reliant",
+          "category": "defensive",
+          "score": 0.086
+        },
+        {
+          "rank": 3,
+          "code": "inverted_fb",
+          "name": "Inverted Fullbacks",
+          "category": "possession",
+          "score": 0.072
+        },
+        {
+          "rank": 4,
+          "code": "false_9",
+          "name": "False 9 System",
+          "category": "possession",
+          "score": 0.056
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:11.482863+00:00",
       "stats_updated_at": "2026-11-30T23:31:20.118739+00:00"
     },
     "474": {
@@ -398,6 +1394,61 @@
       "clean_sheet_pct": 61.1,
       "btts_pct": 22.2,
       "over_25_pct": 38.9,
+      "over_15_pct": 66.7,
+      "fail_to_score_pct": 22.2,
+      "avg_goals_scored_1h": 0.56,
+      "avg_goals_conceded_1h": 0.28,
+      "avg_shots": 9.33,
+      "avg_shots_on_target": 3.11,
+      "avg_xg_for": 1.23,
+      "avg_xg_against": 1.44,
+      "avg_corners": 4.83,
+      "avg_fouls": 21.5,
+      "avg_yellow_cards": 1.56,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "4-3-3": 8,
+        "4-4-2": 1,
+        "5-3-2": 1,
+        "4-1-4-1": 1,
+        "4-2-3-1": 5,
+        "4-3-1-2": 1
+      },
+      "team_style": "pressing",
+      "discipline": "neutral",
+      "pressing_intensity": 0.808,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "man_press",
+          "name": "Man-Oriented Press",
+          "category": "pressing",
+          "score": 0.178
+        },
+        {
+          "rank": 2,
+          "code": "terrorist_fb",
+          "name": "Terrorist Football",
+          "category": "fan",
+          "score": 0.096
+        },
+        {
+          "rank": 3,
+          "code": "anti_football",
+          "name": "Anti-Football",
+          "category": "defensive",
+          "score": 0.082
+        },
+        {
+          "rank": 4,
+          "code": "heritage",
+          "name": "Heritage Football",
+          "category": "fan",
+          "score": 0.07
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:12.359613+00:00",
       "stats_updated_at": "2026-11-30T23:31:30.085659+00:00"
     },
     "475": {
@@ -419,6 +1470,57 @@
       "clean_sheet_pct": 51.2,
       "btts_pct": 48.8,
       "over_25_pct": 68.3,
+      "over_15_pct": 78,
+      "fail_to_score_pct": 7.3,
+      "avg_goals_scored_1h": 1.17,
+      "avg_goals_conceded_1h": 0.32,
+      "avg_shots": 18.16,
+      "avg_shots_on_target": 6.87,
+      "avg_xg_for": 2.23,
+      "avg_xg_against": 0.68,
+      "avg_corners": 6.52,
+      "avg_fouls": 11.45,
+      "avg_yellow_cards": 1.46,
+      "avg_red_cards": 0.02,
+      "formations_used": {
+        "4-3-3": 20,
+        "4-2-3-1": 21
+      },
+      "team_style": "possession",
+      "discipline": "neutral",
+      "pressing_intensity": 0.533,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.211
+        },
+        {
+          "rank": 2,
+          "code": "false_9",
+          "name": "False 9 System",
+          "category": "possession",
+          "score": 0.144
+        },
+        {
+          "rank": 3,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.106
+        },
+        {
+          "rank": 4,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.078
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:11.274511+00:00",
       "stats_updated_at": "2026-11-30T23:31:17.680842+00:00"
     },
     "476": {
@@ -440,6 +1542,57 @@
       "clean_sheet_pct": 60,
       "btts_pct": 40,
       "over_25_pct": 40,
+      "over_15_pct": 80,
+      "fail_to_score_pct": 20,
+      "avg_goals_scored_1h": 0.4,
+      "avg_goals_conceded_1h": 0.2,
+      "avg_shots": null,
+      "avg_shots_on_target": null,
+      "avg_xg_for": null,
+      "avg_xg_against": null,
+      "avg_corners": null,
+      "avg_fouls": null,
+      "avg_yellow_cards": 1.4,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "4-1-4-1": 1,
+        "4-2-3-1": 2
+      },
+      "team_style": "defensive",
+      "discipline": "soft",
+      "pressing_intensity": null,
+      "defensive_line": "",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "low_block",
+          "name": "Low Block",
+          "category": "defensive",
+          "score": 0.768
+        },
+        {
+          "rank": 2,
+          "code": "anti_football",
+          "name": "Anti-Football",
+          "category": "defensive",
+          "score": 0.082
+        },
+        {
+          "rank": 3,
+          "code": "vibes_fc",
+          "name": "Vibes FC",
+          "category": "fan",
+          "score": 0.071
+        },
+        {
+          "rank": 4,
+          "code": "chaos_football",
+          "name": "Chaos Football",
+          "category": "pressing",
+          "score": 0.058
+        }
+      ],
+      "tactics_updated_at": "2026-11-16T23:32:19.647309+00:00",
       "stats_updated_at": "2026-11-30T23:30:56.476222+00:00"
     },
     "477": {
@@ -461,6 +1614,57 @@
       "clean_sheet_pct": 28.6,
       "btts_pct": 57.1,
       "over_25_pct": 57.1,
+      "over_15_pct": 85.7,
+      "fail_to_score_pct": 14.3,
+      "avg_goals_scored_1h": 1.14,
+      "avg_goals_conceded_1h": 0.43,
+      "avg_shots": 13.14,
+      "avg_shots_on_target": 5.71,
+      "avg_xg_for": 1.6,
+      "avg_xg_against": 1.35,
+      "avg_corners": 3.71,
+      "avg_fouls": 11.86,
+      "avg_yellow_cards": 2.57,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "4-3-3": 3,
+        "4-2-3-1": 4
+      },
+      "team_style": "fan",
+      "discipline": "neutral",
+      "pressing_intensity": 0.281,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "chaos_ball",
+          "name": "Chaos Ball",
+          "category": "fan",
+          "score": 0.095
+        },
+        {
+          "rank": 2,
+          "code": "terrorist_fb",
+          "name": "Terrorist Football",
+          "category": "fan",
+          "score": 0.084
+        },
+        {
+          "rank": 3,
+          "code": "anti_football",
+          "name": "Anti-Football",
+          "category": "defensive",
+          "score": 0.075
+        },
+        {
+          "rank": 4,
+          "code": "park_the_bus",
+          "name": "Park the Bus",
+          "category": "defensive",
+          "score": 0.067
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:11.786785+00:00",
       "stats_updated_at": "2026-11-30T23:31:23.193083+00:00"
     },
     "478": {
@@ -482,6 +1686,61 @@
       "clean_sheet_pct": 75,
       "btts_pct": 16.7,
       "over_25_pct": 25,
+      "over_15_pct": 58.3,
+      "fail_to_score_pct": 16.7,
+      "avg_goals_scored_1h": 1.08,
+      "avg_goals_conceded_1h": 0.08,
+      "avg_shots": 15,
+      "avg_shots_on_target": 5,
+      "avg_xg_for": 1.64,
+      "avg_xg_against": 0.47,
+      "avg_corners": 6.5,
+      "avg_fouls": 10.5,
+      "avg_yellow_cards": 1.42,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "3-5-2": 1,
+        "4-3-3": 5,
+        "4-4-2": 1,
+        "3-2-4-1": 2,
+        "4-1-3-2": 1,
+        "4-2-3-1": 2
+      },
+      "team_style": "defensive",
+      "discipline": "soft",
+      "pressing_intensity": 0.505,
+      "defensive_line": "low",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "set_piece",
+          "name": "Set-Piece Reliant",
+          "category": "defensive",
+          "score": 0.67
+        },
+        {
+          "rank": 2,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.035
+        },
+        {
+          "rank": 3,
+          "code": "territory",
+          "name": "Territory Control",
+          "category": "possession",
+          "score": 0.03
+        },
+        {
+          "rank": 4,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.027
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:05.579945+00:00",
       "stats_updated_at": "2026-11-30T23:30:19.466173+00:00"
     },
     "479": {
@@ -503,6 +1762,65 @@
       "clean_sheet_pct": 42.9,
       "btts_pct": 40.5,
       "over_25_pct": 38.1,
+      "over_15_pct": 71.4,
+      "fail_to_score_pct": 33.3,
+      "avg_goals_scored_1h": 0.57,
+      "avg_goals_conceded_1h": 0.5,
+      "avg_shots": 8,
+      "avg_shots_on_target": 2.94,
+      "avg_xg_for": 0.72,
+      "avg_xg_against": 1.26,
+      "avg_corners": 2.25,
+      "avg_fouls": 11.2,
+      "avg_yellow_cards": 1.57,
+      "avg_red_cards": 0.05,
+      "formations_used": {
+        "3-4-3": 1,
+        "3-5-2": 6,
+        "4-3-3": 8,
+        "4-4-2": 9,
+        "5-3-2": 1,
+        "5-4-1": 2,
+        "3-1-4-2": 2,
+        "3-4-2-1": 4,
+        "4-1-4-1": 2,
+        "4-2-3-1": 5
+      },
+      "team_style": "possession",
+      "discipline": "neutral",
+      "pressing_intensity": 0.627,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "inverted_fb",
+          "name": "Inverted Fullbacks",
+          "category": "possession",
+          "score": 0.084
+        },
+        {
+          "rank": 2,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.073
+        },
+        {
+          "rank": 3,
+          "code": "terrorist_fb",
+          "name": "Terrorist Football",
+          "category": "fan",
+          "score": 0.054
+        },
+        {
+          "rank": 4,
+          "code": "moments_fc",
+          "name": "Moments FC",
+          "category": "fan",
+          "score": 0.053
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:08.993129+00:00",
       "stats_updated_at": "2026-11-30T23:30:50.036558+00:00"
     },
     "480": {
@@ -524,6 +1842,60 @@
       "clean_sheet_pct": 30,
       "btts_pct": 70,
       "over_25_pct": 70,
+      "over_15_pct": 80,
+      "fail_to_score_pct": 10,
+      "avg_goals_scored_1h": 0.9,
+      "avg_goals_conceded_1h": 0.6,
+      "avg_shots": 10.44,
+      "avg_shots_on_target": 4.33,
+      "avg_xg_for": 0.72,
+      "avg_xg_against": 0.81,
+      "avg_corners": 3.5,
+      "avg_fouls": 8.14,
+      "avg_yellow_cards": 1.9,
+      "avg_red_cards": 0.1,
+      "formations_used": {
+        "4-3-3": 3,
+        "4-4-2": 3,
+        "4-2-3-1": 2,
+        "4-3-1-2": 1,
+        "4-4-1-1": 1
+      },
+      "team_style": "fan",
+      "discipline": "neutral",
+      "pressing_intensity": 0.47,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "chaos_ball",
+          "name": "Chaos Ball",
+          "category": "fan",
+          "score": 0.406
+        },
+        {
+          "rank": 2,
+          "code": "vibes_fc",
+          "name": "Vibes FC",
+          "category": "fan",
+          "score": 0.054
+        },
+        {
+          "rank": 3,
+          "code": "moments_fc",
+          "name": "Moments FC",
+          "category": "fan",
+          "score": 0.052
+        },
+        {
+          "rank": 4,
+          "code": "inverted_fb",
+          "name": "Inverted Fullbacks",
+          "category": "possession",
+          "score": 0.048
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:08.022758+00:00",
       "stats_updated_at": "2026-11-30T23:30:40.179593+00:00"
     },
     "481": {
@@ -545,6 +1917,59 @@
       "clean_sheet_pct": 47.2,
       "btts_pct": 47.2,
       "over_25_pct": 52.8,
+      "over_15_pct": 72.2,
+      "fail_to_score_pct": 19.4,
+      "avg_goals_scored_1h": 0.94,
+      "avg_goals_conceded_1h": 0.44,
+      "avg_shots": 10.5,
+      "avg_shots_on_target": 2.57,
+      "avg_xg_for": 1.02,
+      "avg_xg_against": 1.06,
+      "avg_corners": 3.71,
+      "avg_fouls": 12.83,
+      "avg_yellow_cards": 1.5,
+      "avg_red_cards": 0.08,
+      "formations_used": {
+        "4-3-3": 6,
+        "4-4-2": 7,
+        "5-4-1": 5,
+        "4-2-3-1": 18
+      },
+      "team_style": "fan",
+      "discipline": "neutral",
+      "pressing_intensity": 0.453,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "terrorist_fb",
+          "name": "Terrorist Football",
+          "category": "fan",
+          "score": 0.159
+        },
+        {
+          "rank": 2,
+          "code": "low_block",
+          "name": "Low Block",
+          "category": "defensive",
+          "score": 0.096
+        },
+        {
+          "rank": 3,
+          "code": "park_the_bus",
+          "name": "Park the Bus",
+          "category": "defensive",
+          "score": 0.073
+        },
+        {
+          "rank": 4,
+          "code": "no_midfield",
+          "name": "No Midfield Just Vibes",
+          "category": "fan",
+          "score": 0.063
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:05.714527+00:00",
       "stats_updated_at": "2026-11-30T23:30:20.138679+00:00"
     },
     "482": {
@@ -566,6 +1991,59 @@
       "clean_sheet_pct": 33.3,
       "btts_pct": 44.4,
       "over_25_pct": 70.4,
+      "over_15_pct": 85.2,
+      "fail_to_score_pct": 22.2,
+      "avg_goals_scored_1h": 1.07,
+      "avg_goals_conceded_1h": 0.44,
+      "avg_shots": 9.36,
+      "avg_shots_on_target": 3.64,
+      "avg_xg_for": 0.9,
+      "avg_xg_against": 1.99,
+      "avg_corners": 3.75,
+      "avg_fouls": 10.29,
+      "avg_yellow_cards": 1.15,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "4-3-3": 8,
+        "4-5-1": 1,
+        "3-4-2-1": 1,
+        "4-2-3-1": 17
+      },
+      "team_style": "defensive",
+      "discipline": "soft",
+      "pressing_intensity": 0.26,
+      "defensive_line": "low",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "park_the_bus",
+          "name": "Park the Bus",
+          "category": "defensive",
+          "score": 0.397
+        },
+        {
+          "rank": 2,
+          "code": "low_block",
+          "name": "Low Block",
+          "category": "defensive",
+          "score": 0.167
+        },
+        {
+          "rank": 3,
+          "code": "terrorist_fb",
+          "name": "Terrorist Football",
+          "category": "fan",
+          "score": 0.083
+        },
+        {
+          "rank": 4,
+          "code": "low_counter",
+          "name": "Low Block Counter",
+          "category": "counter",
+          "score": 0.076
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:07.735219+00:00",
       "stats_updated_at": "2026-11-30T23:30:37.050218+00:00"
     },
     "483": {
@@ -587,6 +2065,57 @@
       "clean_sheet_pct": 27.3,
       "btts_pct": 57.6,
       "over_25_pct": 51.5,
+      "over_15_pct": 81.8,
+      "fail_to_score_pct": 15.2,
+      "avg_goals_scored_1h": 0.85,
+      "avg_goals_conceded_1h": 0.39,
+      "avg_shots": 12.64,
+      "avg_shots_on_target": 5.44,
+      "avg_xg_for": 1.82,
+      "avg_xg_against": 1.17,
+      "avg_corners": 4.44,
+      "avg_fouls": 14.04,
+      "avg_yellow_cards": 1.64,
+      "avg_red_cards": 0.06,
+      "formations_used": {
+        "4-4-2": 1,
+        "4-2-3-1": 32
+      },
+      "team_style": "fan",
+      "discipline": "neutral",
+      "pressing_intensity": 0.642,
+      "defensive_line": "low",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "chaos_ball",
+          "name": "Chaos Ball",
+          "category": "fan",
+          "score": 0.126
+        },
+        {
+          "rank": 2,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.075
+        },
+        {
+          "rank": 3,
+          "code": "chaos_football",
+          "name": "Chaos Football",
+          "category": "pressing",
+          "score": 0.056
+        },
+        {
+          "rank": 4,
+          "code": "territory",
+          "name": "Territory Control",
+          "category": "possession",
+          "score": 0.049
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:13.469207+00:00",
       "stats_updated_at": "2026-11-30T23:31:42.314490+00:00"
     },
     "484": {
@@ -608,6 +2137,61 @@
       "clean_sheet_pct": 53.8,
       "btts_pct": 30.8,
       "over_25_pct": 30.8,
+      "over_15_pct": 61.5,
+      "fail_to_score_pct": 46.2,
+      "avg_goals_scored_1h": 0.54,
+      "avg_goals_conceded_1h": 0.23,
+      "avg_shots": 9,
+      "avg_shots_on_target": 5,
+      "avg_xg_for": 0.92,
+      "avg_xg_against": 1.97,
+      "avg_corners": 2,
+      "avg_fouls": 8,
+      "avg_yellow_cards": 1,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "3-4-3": 5,
+        "4-3-3": 2,
+        "4-4-2": 2,
+        "4-5-1": 1,
+        "5-4-1": 1,
+        "3-4-2-1": 1
+      },
+      "team_style": "fan",
+      "discipline": "soft",
+      "pressing_intensity": 0.269,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "terrorist_fb",
+          "name": "Terrorist Football",
+          "category": "fan",
+          "score": 0.367
+        },
+        {
+          "rank": 2,
+          "code": "park_the_bus",
+          "name": "Park the Bus",
+          "category": "defensive",
+          "score": 0.169
+        },
+        {
+          "rank": 3,
+          "code": "anti_football",
+          "name": "Anti-Football",
+          "category": "defensive",
+          "score": 0.126
+        },
+        {
+          "rank": 4,
+          "code": "set_piece",
+          "name": "Set-Piece Reliant",
+          "category": "defensive",
+          "score": 0.052
+        }
+      ],
+      "tactics_updated_at": "2026-09-21T23:31:35.283568+00:00",
       "stats_updated_at": "2026-11-30T23:32:02.698883+00:00"
     },
     "485": {
@@ -629,6 +2213,61 @@
       "clean_sheet_pct": 44.1,
       "btts_pct": 50,
       "over_25_pct": 58.8,
+      "over_15_pct": 82.4,
+      "fail_to_score_pct": 14.7,
+      "avg_goals_scored_1h": 0.76,
+      "avg_goals_conceded_1h": 0.56,
+      "avg_shots": 17.88,
+      "avg_shots_on_target": 6.17,
+      "avg_xg_for": 2.09,
+      "avg_xg_against": 0.92,
+      "avg_corners": 6.08,
+      "avg_fouls": 10.42,
+      "avg_yellow_cards": 1.44,
+      "avg_red_cards": 0.06,
+      "formations_used": {
+        "4-3-3": 5,
+        "4-4-2": 1,
+        "4-1-4-1": 1,
+        "4-2-3-1": 23,
+        "4-3-1-2": 3,
+        "4-4-1-1": 1
+      },
+      "team_style": "possession",
+      "discipline": "neutral",
+      "pressing_intensity": 0.501,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.143
+        },
+        {
+          "rank": 2,
+          "code": "false_9",
+          "name": "False 9 System",
+          "category": "possession",
+          "score": 0.125
+        },
+        {
+          "rank": 3,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.118
+        },
+        {
+          "rank": 4,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.076
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:07.971992+00:00",
       "stats_updated_at": "2026-11-30T23:30:39.714874+00:00"
     },
     "486": {
@@ -650,6 +2289,60 @@
       "clean_sheet_pct": 50,
       "btts_pct": 50,
       "over_25_pct": 61.1,
+      "over_15_pct": 77.8,
+      "fail_to_score_pct": 5.6,
+      "avg_goals_scored_1h": 0.67,
+      "avg_goals_conceded_1h": 0.22,
+      "avg_shots": 14.75,
+      "avg_shots_on_target": 6.5,
+      "avg_xg_for": 1.84,
+      "avg_xg_against": 1.38,
+      "avg_corners": 5.67,
+      "avg_fouls": 13.17,
+      "avg_yellow_cards": 1.56,
+      "avg_red_cards": 0.06,
+      "formations_used": {
+        "3-4-3": 3,
+        "4-3-3": 7,
+        "3-4-2-1": 1,
+        "4-1-4-1": 2,
+        "4-2-3-1": 4
+      },
+      "team_style": "possession",
+      "discipline": "neutral",
+      "pressing_intensity": 0.515,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.27
+        },
+        {
+          "rank": 2,
+          "code": "total_football",
+          "name": "Total Football",
+          "category": "possession",
+          "score": 0.21
+        },
+        {
+          "rank": 3,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.136
+        },
+        {
+          "rank": 4,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.047
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:12.952569+00:00",
       "stats_updated_at": "2026-11-30T23:31:36.922105+00:00"
     },
     "488": {
@@ -671,6 +2364,61 @@
       "clean_sheet_pct": 28.1,
       "btts_pct": 71.9,
       "over_25_pct": 81.2,
+      "over_15_pct": 87.5,
+      "fail_to_score_pct": 6.2,
+      "avg_goals_scored_1h": 1.25,
+      "avg_goals_conceded_1h": 0.56,
+      "avg_shots": 15.12,
+      "avg_shots_on_target": 5.64,
+      "avg_xg_for": 2.21,
+      "avg_xg_against": 1.09,
+      "avg_corners": 5.24,
+      "avg_fouls": 9.08,
+      "avg_yellow_cards": 0.91,
+      "avg_red_cards": 0.03,
+      "formations_used": {
+        "4-3-3": 16,
+        "4-4-2": 10,
+        "4-5-1": 1,
+        "4-1-3-2": 1,
+        "4-1-4-1": 1,
+        "4-2-3-1": 3
+      },
+      "team_style": "possession",
+      "discipline": "soft",
+      "pressing_intensity": 0.365,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.235
+        },
+        {
+          "rank": 2,
+          "code": "chaos_ball",
+          "name": "Chaos Ball",
+          "category": "fan",
+          "score": 0.158
+        },
+        {
+          "rank": 3,
+          "code": "total_football",
+          "name": "Total Football",
+          "category": "possession",
+          "score": 0.105
+        },
+        {
+          "rank": 4,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.081
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:14.611536+00:00",
       "stats_updated_at": "2026-11-30T23:31:51.709884+00:00"
     },
     "489": {
@@ -692,6 +2440,64 @@
       "clean_sheet_pct": 63.6,
       "btts_pct": 29.5,
       "over_25_pct": 50,
+      "over_15_pct": 75,
+      "fail_to_score_pct": 6.8,
+      "avg_goals_scored_1h": 1.02,
+      "avg_goals_conceded_1h": 0.16,
+      "avg_shots": 14.07,
+      "avg_shots_on_target": 5.89,
+      "avg_xg_for": 1.06,
+      "avg_xg_against": 0.4,
+      "avg_corners": 5.09,
+      "avg_fouls": 11.36,
+      "avg_yellow_cards": 1.39,
+      "avg_red_cards": 0.07,
+      "formations_used": {
+        "3-5-2": 1,
+        "4-3-3": 14,
+        "4-4-2": 17,
+        "3-4-2-1": 1,
+        "4-1-3-2": 3,
+        "4-1-4-1": 1,
+        "4-2-2-2": 2,
+        "4-2-3-1": 4,
+        "4-3-1-2": 1
+      },
+      "team_style": "possession",
+      "discipline": "neutral",
+      "pressing_intensity": 0.757,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.178
+        },
+        {
+          "rank": 2,
+          "code": "inverted_fb",
+          "name": "Inverted Fullbacks",
+          "category": "possession",
+          "score": 0.132
+        },
+        {
+          "rank": 3,
+          "code": "false_9",
+          "name": "False 9 System",
+          "category": "possession",
+          "score": 0.089
+        },
+        {
+          "rank": 4,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.082
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:11.186812+00:00",
       "stats_updated_at": "2026-11-30T23:31:16.628379+00:00"
     },
     "490": {
@@ -713,6 +2519,59 @@
       "clean_sheet_pct": 41.2,
       "btts_pct": 58.8,
       "over_25_pct": 70.6,
+      "over_15_pct": 94.1,
+      "fail_to_score_pct": 5.9,
+      "avg_goals_scored_1h": 0.88,
+      "avg_goals_conceded_1h": 0.41,
+      "avg_shots": 13,
+      "avg_shots_on_target": 4.17,
+      "avg_xg_for": 1.88,
+      "avg_xg_against": 1.21,
+      "avg_corners": 6.17,
+      "avg_fouls": 10,
+      "avg_yellow_cards": 1.53,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "3-5-2": 1,
+        "4-3-3": 11,
+        "4-4-2": 1,
+        "4-2-3-1": 4
+      },
+      "team_style": "possession",
+      "discipline": "neutral",
+      "pressing_intensity": 0.506,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.222
+        },
+        {
+          "rank": 2,
+          "code": "total_football",
+          "name": "Total Football",
+          "category": "possession",
+          "score": 0.148
+        },
+        {
+          "rank": 3,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.125
+        },
+        {
+          "rank": 4,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.116
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:06.808912+00:00",
       "stats_updated_at": "2026-11-30T23:30:27.068704+00:00"
     },
     "491": {
@@ -734,6 +2593,61 @@
       "clean_sheet_pct": 46.3,
       "btts_pct": 53.7,
       "over_25_pct": 65.9,
+      "over_15_pct": 87.8,
+      "fail_to_score_pct": 0,
+      "avg_goals_scored_1h": 1.1,
+      "avg_goals_conceded_1h": 0.34,
+      "avg_shots": 17.56,
+      "avg_shots_on_target": 6.9,
+      "avg_xg_for": 2.2,
+      "avg_xg_against": 0.95,
+      "avg_corners": 6.76,
+      "avg_fouls": 12.24,
+      "avg_yellow_cards": 2.02,
+      "avg_red_cards": 0.05,
+      "formations_used": {
+        "4-4-2": 17,
+        "4-1-3-2": 2,
+        "4-1-4-1": 1,
+        "4-2-3-1": 11,
+        "4-3-1-2": 1,
+        "4-4-1-1": 9
+      },
+      "team_style": "possession",
+      "discipline": "neutral",
+      "pressing_intensity": 0.598,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.108
+        },
+        {
+          "rank": 2,
+          "code": "false_9",
+          "name": "False 9 System",
+          "category": "possession",
+          "score": 0.101
+        },
+        {
+          "rank": 3,
+          "code": "overload_isolate",
+          "name": "Overload-to-Isolate",
+          "category": "possession",
+          "score": 0.066
+        },
+        {
+          "rank": 4,
+          "code": "wing_play",
+          "name": "Wing Play",
+          "category": "wide",
+          "score": 0.056
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:10.409350+00:00",
       "stats_updated_at": "2026-11-30T23:31:08.150211+00:00"
     },
     "493": {
@@ -755,6 +2669,60 @@
       "clean_sheet_pct": 53.7,
       "btts_pct": 43.9,
       "over_25_pct": 58.5,
+      "over_15_pct": 85.4,
+      "fail_to_score_pct": 7.3,
+      "avg_goals_scored_1h": 1,
+      "avg_goals_conceded_1h": 0.27,
+      "avg_shots": 15.91,
+      "avg_shots_on_target": 5.94,
+      "avg_xg_for": 2.01,
+      "avg_xg_against": 0.95,
+      "avg_corners": 6.03,
+      "avg_fouls": 9.29,
+      "avg_yellow_cards": 1.24,
+      "avg_red_cards": 0.05,
+      "formations_used": {
+        "4-3-3": 4,
+        "4-4-2": 2,
+        "3-4-2-1": 2,
+        "4-1-4-1": 3,
+        "4-2-3-1": 30
+      },
+      "team_style": "possession",
+      "discipline": "soft",
+      "pressing_intensity": 0.513,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.148
+        },
+        {
+          "rank": 2,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.133
+        },
+        {
+          "rank": 3,
+          "code": "false_9",
+          "name": "False 9 System",
+          "category": "possession",
+          "score": 0.095
+        },
+        {
+          "rank": 4,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.089
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:14.967010+00:00",
       "stats_updated_at": "2026-11-30T23:31:55.187616+00:00"
     },
     "494": {
@@ -776,6 +2744,57 @@
       "clean_sheet_pct": 0,
       "btts_pct": 83.3,
       "over_25_pct": 100,
+      "over_15_pct": 100,
+      "fail_to_score_pct": 16.7,
+      "avg_goals_scored_1h": 0.5,
+      "avg_goals_conceded_1h": 1.17,
+      "avg_shots": 12.83,
+      "avg_shots_on_target": 4.33,
+      "avg_xg_for": 1.39,
+      "avg_xg_against": 2.25,
+      "avg_corners": 4,
+      "avg_fouls": 9.83,
+      "avg_yellow_cards": 2,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "4-5-1": 1,
+        "4-2-3-1": 5
+      },
+      "team_style": "fan",
+      "discipline": "neutral",
+      "pressing_intensity": 0.287,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "chaos_ball",
+          "name": "Chaos Ball",
+          "category": "fan",
+          "score": 0.437
+        },
+        {
+          "rank": 2,
+          "code": "park_the_bus",
+          "name": "Park the Bus",
+          "category": "defensive",
+          "score": 0.103
+        },
+        {
+          "rank": 3,
+          "code": "vibes_fc",
+          "name": "Vibes FC",
+          "category": "fan",
+          "score": 0.067
+        },
+        {
+          "rank": 4,
+          "code": "low_counter",
+          "name": "Low Block Counter",
+          "category": "counter",
+          "score": 0.038
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:14.576318+00:00",
       "stats_updated_at": "2026-11-30T23:31:51.507542+00:00"
     },
     "495": {
@@ -797,6 +2816,60 @@
       "clean_sheet_pct": 23.1,
       "btts_pct": 53.8,
       "over_25_pct": 46.2,
+      "over_15_pct": 61.5,
+      "fail_to_score_pct": 38.5,
+      "avg_goals_scored_1h": 0.15,
+      "avg_goals_conceded_1h": 0.62,
+      "avg_shots": 7.25,
+      "avg_shots_on_target": 1.62,
+      "avg_xg_for": 0.82,
+      "avg_xg_against": 1.32,
+      "avg_corners": 2.38,
+      "avg_fouls": 12.5,
+      "avg_yellow_cards": 1.62,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "4-4-2": 1,
+        "5-4-1": 1,
+        "4-1-4-1": 3,
+        "4-2-3-1": 4,
+        "4-4-1-1": 3
+      },
+      "team_style": "defensive",
+      "discipline": "neutral",
+      "pressing_intensity": 0.308,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "park_the_bus",
+          "name": "Park the Bus",
+          "category": "defensive",
+          "score": 0.327
+        },
+        {
+          "rank": 2,
+          "code": "terrorist_fb",
+          "name": "Terrorist Football",
+          "category": "fan",
+          "score": 0.281
+        },
+        {
+          "rank": 3,
+          "code": "low_block",
+          "name": "Low Block",
+          "category": "defensive",
+          "score": 0.085
+        },
+        {
+          "rank": 4,
+          "code": "anti_football",
+          "name": "Anti-Football",
+          "category": "defensive",
+          "score": 0.036
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:07.143225+00:00",
       "stats_updated_at": "2026-11-30T23:30:30.074672+00:00"
     },
     "496": {
@@ -818,6 +2891,63 @@
       "clean_sheet_pct": 27.5,
       "btts_pct": 57.5,
       "over_25_pct": 42.5,
+      "over_15_pct": 77.5,
+      "fail_to_score_pct": 20,
+      "avg_goals_scored_1h": 0.78,
+      "avg_goals_conceded_1h": 0.53,
+      "avg_shots": 13.42,
+      "avg_shots_on_target": 4.84,
+      "avg_xg_for": 0.97,
+      "avg_xg_against": 1.13,
+      "avg_corners": 4.36,
+      "avg_fouls": 12.52,
+      "avg_yellow_cards": 1.75,
+      "avg_red_cards": 0.05,
+      "formations_used": {
+        "3-4-3": 2,
+        "4-3-3": 2,
+        "4-4-2": 3,
+        "5-4-1": 17,
+        "3-4-1-2": 1,
+        "3-4-2-1": 6,
+        "4-1-4-1": 2,
+        "4-2-3-1": 7
+      },
+      "team_style": "possession",
+      "discipline": "neutral",
+      "pressing_intensity": 0.521,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.077
+        },
+        {
+          "rank": 2,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.075
+        },
+        {
+          "rank": 3,
+          "code": "total_football",
+          "name": "Total Football",
+          "category": "possession",
+          "score": 0.064
+        },
+        {
+          "rank": 4,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.064
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:14.903427+00:00",
       "stats_updated_at": "2026-11-30T23:31:54.563175+00:00"
     },
     "497": {
@@ -839,6 +2969,64 @@
       "clean_sheet_pct": 42.1,
       "btts_pct": 50,
       "over_25_pct": 55.3,
+      "over_15_pct": 73.7,
+      "fail_to_score_pct": 23.7,
+      "avg_goals_scored_1h": 0.68,
+      "avg_goals_conceded_1h": 0.53,
+      "avg_shots": 8,
+      "avg_shots_on_target": 2.92,
+      "avg_xg_for": 0.96,
+      "avg_xg_against": 1.64,
+      "avg_corners": 2.5,
+      "avg_fouls": 12.3,
+      "avg_yellow_cards": 1.37,
+      "avg_red_cards": 0.05,
+      "formations_used": {
+        "3-4-3": 7,
+        "5-3-2": 3,
+        "5-4-1": 4,
+        "3-1-4-2": 1,
+        "3-4-2-1": 11,
+        "4-1-2-3": 1,
+        "4-1-4-1": 1,
+        "4-2-3-1": 7,
+        "4-4-1-1": 1
+      },
+      "team_style": "fan",
+      "discipline": "neutral",
+      "pressing_intensity": 0.385,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "terrorist_fb",
+          "name": "Terrorist Football",
+          "category": "fan",
+          "score": 0.223
+        },
+        {
+          "rank": 2,
+          "code": "park_the_bus",
+          "name": "Park the Bus",
+          "category": "defensive",
+          "score": 0.112
+        },
+        {
+          "rank": 3,
+          "code": "low_block",
+          "name": "Low Block",
+          "category": "defensive",
+          "score": 0.081
+        },
+        {
+          "rank": 4,
+          "code": "chaos_ball",
+          "name": "Chaos Ball",
+          "category": "fan",
+          "score": 0.052
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:08.447753+00:00",
       "stats_updated_at": "2026-11-30T23:30:44.353883+00:00"
     },
     "498": {
@@ -860,6 +3048,61 @@
       "clean_sheet_pct": 50,
       "btts_pct": 40.5,
       "over_25_pct": 45.2,
+      "over_15_pct": 59.5,
+      "fail_to_score_pct": 26.2,
+      "avg_goals_scored_1h": 0.71,
+      "avg_goals_conceded_1h": 0.29,
+      "avg_shots": 13.86,
+      "avg_shots_on_target": 5,
+      "avg_xg_for": 0.81,
+      "avg_xg_against": 0.34,
+      "avg_corners": 4.55,
+      "avg_fouls": 14.21,
+      "avg_yellow_cards": 1.74,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "3-4-3": 1,
+        "4-3-3": 18,
+        "4-4-2": 1,
+        "4-2-3-1": 19,
+        "4-3-1-2": 2,
+        "4-4-1-1": 1
+      },
+      "team_style": "possession",
+      "discipline": "neutral",
+      "pressing_intensity": 0.587,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "ball_dominant",
+          "name": "Ball Dominant",
+          "category": "possession",
+          "score": 0.175
+        },
+        {
+          "rank": 2,
+          "code": "total_football",
+          "name": "Total Football",
+          "category": "possession",
+          "score": 0.128
+        },
+        {
+          "rank": 3,
+          "code": "positional",
+          "name": "Positional Play",
+          "category": "possession",
+          "score": 0.088
+        },
+        {
+          "rank": 4,
+          "code": "tiki_taka",
+          "name": "Tiki-Taka",
+          "category": "possession",
+          "score": 0.077
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:12.532189+00:00",
       "stats_updated_at": "2026-11-30T23:31:31.943708+00:00"
     },
     "648": {
@@ -881,6 +3124,60 @@
       "clean_sheet_pct": 43.2,
       "btts_pct": 43.2,
       "over_25_pct": 24.3,
+      "over_15_pct": 62.2,
+      "fail_to_score_pct": 21.6,
+      "avg_goals_scored_1h": 0.7,
+      "avg_goals_conceded_1h": 0.32,
+      "avg_shots": 10.91,
+      "avg_shots_on_target": 3,
+      "avg_xg_for": 0.83,
+      "avg_xg_against": 0.79,
+      "avg_corners": 4.09,
+      "avg_fouls": 13.5,
+      "avg_yellow_cards": 0.92,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "4-3-3": 11,
+        "4-4-2": 7,
+        "5-3-2": 3,
+        "4-1-4-1": 6,
+        "4-2-3-1": 7
+      },
+      "team_style": "fan",
+      "discipline": "soft",
+      "pressing_intensity": 0.321,
+      "defensive_line": "high",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "terrorist_fb",
+          "name": "Terrorist Football",
+          "category": "fan",
+          "score": 0.223
+        },
+        {
+          "rank": 2,
+          "code": "low_block",
+          "name": "Low Block",
+          "category": "defensive",
+          "score": 0.077
+        },
+        {
+          "rank": 3,
+          "code": "park_the_bus",
+          "name": "Park the Bus",
+          "category": "defensive",
+          "score": 0.065
+        },
+        {
+          "rank": 4,
+          "code": "heritage",
+          "name": "Heritage Football",
+          "category": "fan",
+          "score": 0.039
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:14.400776+00:00",
       "stats_updated_at": "2026-11-30T23:31:49.981878+00:00"
     },
     "731": {
@@ -902,6 +3199,63 @@
       "clean_sheet_pct": 16.7,
       "btts_pct": 66.7,
       "over_25_pct": 66.7,
+      "over_15_pct": 90,
+      "fail_to_score_pct": 16.7,
+      "avg_goals_scored_1h": 1,
+      "avg_goals_conceded_1h": 0.63,
+      "avg_shots": 10.95,
+      "avg_shots_on_target": 4.35,
+      "avg_xg_for": 1.39,
+      "avg_xg_against": 1.55,
+      "avg_corners": 4.05,
+      "avg_fouls": 11.35,
+      "avg_yellow_cards": 1.47,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "3-4-3": 1,
+        "3-5-2": 8,
+        "4-4-2": 7,
+        "3-1-4-2": 3,
+        "3-4-1-2": 5,
+        "3-4-2-1": 3,
+        "4-2-2-2": 1,
+        "4-2-3-1": 2
+      },
+      "team_style": "possession",
+      "discipline": "soft",
+      "pressing_intensity": 0.296,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "inverted_fb",
+          "name": "Inverted Fullbacks",
+          "category": "possession",
+          "score": 0.067
+        },
+        {
+          "rank": 2,
+          "code": "moments_fc",
+          "name": "Moments FC",
+          "category": "fan",
+          "score": 0.065
+        },
+        {
+          "rank": 3,
+          "code": "set_piece",
+          "name": "Set-Piece Reliant",
+          "category": "defensive",
+          "score": 0.064
+        },
+        {
+          "rank": 4,
+          "code": "chaos_ball",
+          "name": "Chaos Ball",
+          "category": "fan",
+          "score": 0.058
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:09.179191+00:00",
       "stats_updated_at": "2026-11-30T23:30:52.052921+00:00"
     },
     "930": {
@@ -923,6 +3277,64 @@
       "clean_sheet_pct": 29.2,
       "btts_pct": 66.7,
       "over_25_pct": 66.7,
+      "over_15_pct": 91.7,
+      "fail_to_score_pct": 12.5,
+      "avg_goals_scored_1h": 0.88,
+      "avg_goals_conceded_1h": 0.29,
+      "avg_shots": 15.06,
+      "avg_shots_on_target": 5.56,
+      "avg_xg_for": 1.7,
+      "avg_xg_against": 1.3,
+      "avg_corners": 6.5,
+      "avg_fouls": 14.69,
+      "avg_yellow_cards": 1.75,
+      "avg_red_cards": 0.04,
+      "formations_used": {
+        "3-4-3": 1,
+        "3-5-2": 1,
+        "4-3-3": 2,
+        "4-4-2": 1,
+        "5-4-1": 1,
+        "3-1-4-2": 1,
+        "3-4-2-1": 7,
+        "4-1-4-1": 1,
+        "4-2-3-1": 9
+      },
+      "team_style": "wide",
+      "discipline": "neutral",
+      "pressing_intensity": 0.55,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "cross_pray",
+          "name": "Cross & Pray",
+          "category": "wide",
+          "score": 0.201
+        },
+        {
+          "rank": 2,
+          "code": "wing_play",
+          "name": "Wing Play",
+          "category": "wide",
+          "score": 0.136
+        },
+        {
+          "rank": 3,
+          "code": "chaos_ball",
+          "name": "Chaos Ball",
+          "category": "fan",
+          "score": 0.093
+        },
+        {
+          "rank": 4,
+          "code": "overload_isolate",
+          "name": "Overload-to-Isolate",
+          "category": "possession",
+          "score": 0.061
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:12.299633+00:00",
       "stats_updated_at": "2026-11-30T23:31:29.731560+00:00"
     },
     "931": {
@@ -944,6 +3356,60 @@
       "clean_sheet_pct": 23.3,
       "btts_pct": 66.7,
       "over_25_pct": 50,
+      "over_15_pct": 80,
+      "fail_to_score_pct": 20,
+      "avg_goals_scored_1h": 0.53,
+      "avg_goals_conceded_1h": 0.7,
+      "avg_shots": 13.24,
+      "avg_shots_on_target": 4.43,
+      "avg_xg_for": 1.41,
+      "avg_xg_against": 1.24,
+      "avg_corners": 4.1,
+      "avg_fouls": 15.29,
+      "avg_yellow_cards": 2.33,
+      "avg_red_cards": 0.03,
+      "formations_used": {
+        "4-3-3": 2,
+        "4-4-2": 15,
+        "5-3-2": 5,
+        "4-2-2-2": 1,
+        "4-2-3-1": 7
+      },
+      "team_style": "defensive",
+      "discipline": "neutral",
+      "pressing_intensity": 0.345,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "anti_football",
+          "name": "Anti-Football",
+          "category": "defensive",
+          "score": 0.088
+        },
+        {
+          "rank": 2,
+          "code": "set_piece",
+          "name": "Set-Piece Reliant",
+          "category": "defensive",
+          "score": 0.067
+        },
+        {
+          "rank": 3,
+          "code": "terrorist_fb",
+          "name": "Terrorist Football",
+          "category": "fan",
+          "score": 0.05
+        },
+        {
+          "rank": 4,
+          "code": "heritage",
+          "name": "Heritage Football",
+          "category": "fan",
+          "score": 0.047
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:14.451987+00:00",
       "stats_updated_at": "2026-11-30T23:31:50.285675+00:00"
     },
     "932": {
@@ -965,6 +3431,57 @@
       "clean_sheet_pct": 0,
       "btts_pct": 100,
       "over_25_pct": 100,
+      "over_15_pct": 100,
+      "fail_to_score_pct": 0,
+      "avg_goals_scored_1h": 1,
+      "avg_goals_conceded_1h": 1,
+      "avg_shots": 11.5,
+      "avg_shots_on_target": 5,
+      "avg_xg_for": 1.12,
+      "avg_xg_against": 2.45,
+      "avg_corners": 3.5,
+      "avg_fouls": 11.5,
+      "avg_yellow_cards": 2,
+      "avg_red_cards": 0,
+      "formations_used": {
+        "5-3-2": 1,
+        "4-2-3-1": 2
+      },
+      "team_style": "pressing",
+      "discipline": "neutral",
+      "pressing_intensity": 0.743,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "gegenpressing",
+          "name": "Gegenpressing",
+          "category": "pressing",
+          "score": 0.071
+        },
+        {
+          "rank": 2,
+          "code": "high_press",
+          "name": "High Press",
+          "category": "pressing",
+          "score": 0.069
+        },
+        {
+          "rank": 3,
+          "code": "wing_play",
+          "name": "Wing Play",
+          "category": "wide",
+          "score": 0.069
+        },
+        {
+          "rank": 4,
+          "code": "overload_isolate",
+          "name": "Overload-to-Isolate",
+          "category": "possession",
+          "score": 0.067
+        }
+      ],
+      "tactics_updated_at": "2026-05-18T23:30:54.402465+00:00",
       "stats_updated_at": "2026-11-30T23:31:50.384010+00:00"
     },
     "933": {
@@ -986,6 +3503,60 @@
       "clean_sheet_pct": 45.2,
       "btts_pct": 41.9,
       "over_25_pct": 45.2,
+      "over_15_pct": 61.3,
+      "fail_to_score_pct": 25.8,
+      "avg_goals_scored_1h": 0.58,
+      "avg_goals_conceded_1h": 0.42,
+      "avg_shots": 6.88,
+      "avg_shots_on_target": 1.75,
+      "avg_xg_for": 0.32,
+      "avg_xg_against": 1.83,
+      "avg_corners": 3.12,
+      "avg_fouls": 9.38,
+      "avg_yellow_cards": 1.19,
+      "avg_red_cards": 0.13,
+      "formations_used": {
+        "4-3-3": 2,
+        "4-4-2": 7,
+        "3-4-2-1": 1,
+        "4-1-4-1": 1,
+        "4-2-3-1": 20
+      },
+      "team_style": "defensive",
+      "discipline": "neutral",
+      "pressing_intensity": 0.243,
+      "defensive_line": "mid",
+      "tactical_styles": [
+        {
+          "rank": 1,
+          "code": "park_the_bus",
+          "name": "Park the Bus",
+          "category": "defensive",
+          "score": 0.313
+        },
+        {
+          "rank": 2,
+          "code": "low_block",
+          "name": "Low Block",
+          "category": "defensive",
+          "score": 0.161
+        },
+        {
+          "rank": 3,
+          "code": "terrorist_fb",
+          "name": "Terrorist Football",
+          "category": "fan",
+          "score": 0.092
+        },
+        {
+          "rank": 4,
+          "code": "set_piece",
+          "name": "Set-Piece Reliant",
+          "category": "defensive",
+          "score": 0.084
+        }
+      ],
+      "tactics_updated_at": "2026-11-30T23:32:09.175793+00:00",
       "stats_updated_at": "2026-11-30T23:30:52.009545+00:00"
     }
   }
