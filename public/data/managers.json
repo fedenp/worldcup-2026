@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T11:20:16.836Z",
+  "updated_at": "2026-12-14T03:04:46.340Z",
   "managers": {
     "451": {
       "id": 2039,
@@ -320,6 +320,51 @@
       ],
       "tactics_updated_at": "2026-12-07T23:32:50.446391+00:00",
       "stats_updated_at": "2026-12-07T23:31:26.189860+00:00"
+    },
+    "457": {
+      "id": 5723,
+      "name": "Steven Cherundolo",
+      "short_name": "S. Cherundolo",
+      "country": "USA",
+      "tactical_profile": "",
+      "preferred_formation": "",
+      "current_team_id": 457,
+      "current_team": {
+        "id": 457,
+        "name": "USA",
+        "short_name": "USA"
+      },
+      "matches_total": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "win_pct": null,
+      "avg_goals_scored": null,
+      "avg_goals_conceded": null,
+      "avg_possession": null,
+      "clean_sheet_pct": null,
+      "btts_pct": null,
+      "over_25_pct": null,
+      "over_15_pct": null,
+      "fail_to_score_pct": null,
+      "avg_goals_scored_1h": null,
+      "avg_goals_conceded_1h": null,
+      "avg_shots": null,
+      "avg_shots_on_target": null,
+      "avg_xg_for": null,
+      "avg_xg_against": null,
+      "avg_corners": null,
+      "avg_fouls": null,
+      "avg_yellow_cards": null,
+      "avg_red_cards": null,
+      "formations_used": {},
+      "team_style": "",
+      "discipline": "",
+      "pressing_intensity": null,
+      "defensive_line": "",
+      "tactical_styles": [],
+      "tactics_updated_at": null,
+      "stats_updated_at": null
     },
     "458": {
       "id": 90,
