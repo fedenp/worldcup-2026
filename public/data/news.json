@@ -1,20 +1,36 @@
 {
-  "updatedAt": "2026-12-29T02:44:26.398Z",
+  "updatedAt": "2026-12-29T11:57:12.883Z",
   "items": [
     {
-      "title": "Gastón Benedetti deja Estudiantes de La Plata y se suma a Botafogo",
-      "description": "El lateral, que era titular en el equipo del Cacique Medina, jugará en el ascenso brasileño",
-      "link": "https://www.lanacion.com.ar/deportes/futbol/gaston-benedetti-deja-estudiantes-y-pasa-a-botafogo-nid28122026/",
-      "publishedAt": "2026-12-29T02:01:31.000Z",
-      "imageUrl": "https://resizer.glanacion.com/resizer/v2/ZAZYO66HV5BG3FUA5ZGFLCZNTA.JPG?auth=2a608f345f9e47e1308ac2c4c16bac7949f0ba72177b28129082521428082a6e&smart=true&width=2500&height=1667",
+      "title": "Murió Ana Gabriela, la esposa de Julián Quiñones, el delantero mexicano que hizo el primer gol del Mundial 2026",
+      "description": "La noticia fue confirmada el lunes por el Al Qadsiah de Arabia Saudita; la mujer era influencer y llevaba siete años de relación con el futbolista",
+      "link": "https://www.lanacion.com.ar/deportes/murio-ana-gabriela-la-esposa-de-julian-quinones-el-delantero-mexicano-que-hizo-el-primer-gol-del-nid29122026/",
+      "publishedAt": "2026-12-29T11:36:33.000Z",
+      "imageUrl": "https://resizer.glanacion.com/resizer/v2/UL4XADVJIZBP3MCCO7AZ5MP2EY.jpg?auth=c1b479f8fc6425506a76a6528b89194870a2068c979a8ace8c4ae7859b52434d&smart=true&width=3072&height=4096",
+      "source": "La Nación Deportes"
+    },
+    {
+      "title": "La agenda de la TV del martes: juega Manchester City en la Premier League, el Championship y la Liga Nacional de basquet",
+      "description": "La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas",
+      "link": "https://www.lanacion.com.ar/deportes/futbol/la-agenda-de-la-tv-del-martes-juega-manchester-city-en-la-premier-league-el-championship-y-la-liga-nid28122026/",
+      "publishedAt": "2026-12-29T03:15:00.000Z",
+      "imageUrl": "https://resizer.glanacion.com/resizer/v2/U7ASXF374ZHYHH3RC6HE3UMZQY.JPG?auth=bed8b789eb30ff16e5a7d25efd541c1ce16ca516cf3e67ea6ac299c1fa09a3ab&smart=true&width=1999&height=1333",
       "source": "La Nación Deportes"
     },
     {
       "title": "Cristiano Ronaldo pidió por la paz mundial tras recibir el premio a mejor futbolista de la historia: “Paren las guerras”",
       "description": "El delantero portugués fue condecorado en la ceremonia de los Globe Soccer Awards, realizada en Dubái, y dejó un mensaje para los líderes del mundo",
       "link": "https://www.lanacion.com.ar/deportes/futbol/cristiano-ronaldo-pidio-por-la-paz-mundial-tras-recibir-el-premio-a-mejor-futbolista-de-la-historia-nid28122026/",
-      "publishedAt": "2026-12-29T02:01:00.000Z",
+      "publishedAt": "2026-12-29T03:08:21.000Z",
       "imageUrl": "https://resizer.glanacion.com/resizer/v2/75JILXMEG5GHZDPXF26QX4HNBA.JPG?auth=946845eb080876895733229ed09ce3948464748d849179a74438313a43c5c547&smart=true&width=6000&height=4000",
+      "source": "La Nación Deportes"
+    },
+    {
+      "title": "Gastón Benedetti deja Estudiantes de La Plata y se suma a Botafogo",
+      "description": "El lateral, que era titular en el equipo del Cacique Medina, jugará en el ascenso brasileño",
+      "link": "https://www.lanacion.com.ar/deportes/futbol/gaston-benedetti-deja-estudiantes-y-pasa-a-botafogo-nid28122026/",
+      "publishedAt": "2026-12-29T02:01:31.000Z",
+      "imageUrl": "https://resizer.glanacion.com/resizer/v2/ZAZYO66HV5BG3FUA5ZGFLCZNTA.JPG?auth=2a608f345f9e47e1308ac2c4c16bac7949f0ba72177b28129082521428082a6e&smart=true&width=2500&height=1667",
       "source": "La Nación Deportes"
     },
     {
@@ -39,14 +55,6 @@
       "link": "https://www.lanacion.com.ar/deportes/futbol/sebastian-mendez-dirigira-a-iraklis-tesalonica-de-grecia-nid28122026/",
       "publishedAt": "2026-12-29T00:45:41.000Z",
       "imageUrl": "https://resizer.glanacion.com/resizer/v2/EZ4PQ47RLVG2PIPX2WRCEFQJJ4.JPG?auth=76f295ec4f9c42390af82f33a1241bb80c66b82e3d133a4d08cfeb283677c767&smart=true&width=2955&height=2022",
-      "source": "La Nación Deportes"
-    },
-    {
-      "title": "La agenda de la TV del martes: juega Manchester City en la Premier League, el Championship y la Liga Nacional de basquet",
-      "description": "La actividad deportiva en la continuidad de la semana, disponible a través de las pantallas",
-      "link": "https://www.lanacion.com.ar/deportes/futbol/la-agenda-de-la-tv-del-martes-juega-manchester-city-en-la-premier-league-el-championship-y-la-liga-nid28122026/",
-      "publishedAt": "2026-12-29T00:31:56.000Z",
-      "imageUrl": "https://resizer.glanacion.com/resizer/v2/U7ASXF374ZHYHH3RC6HE3UMZQY.JPG?auth=bed8b789eb30ff16e5a7d25efd541c1ce16ca516cf3e67ea6ac299c1fa09a3ab&smart=true&width=1999&height=1333",
       "source": "La Nación Deportes"
     },
     {
@@ -151,14 +159,6 @@
       "link": "https://www.lanacion.com.ar/deportes/futbol/yoshan-valois-el-delantero-de-lanus-que-fue-campeon-de-un-torneo-barrial-en-colombia-y-casi-se-nid28122026/",
       "publishedAt": "2026-12-28T18:37:40.000Z",
       "imageUrl": "https://resizer.glanacion.com/resizer/v2/ENXP3W4Y4ZBZ3LT5GPWU5COC2Q.jpg?auth=0c3d2f6069f9d07d2934c3e90f047e667980b3e992c7b519ebbdcc203fe8e9c3&smart=true&width=674&height=960",
-      "source": "La Nación Deportes"
-    },
-    {
-      "title": "Boxing Day en el rugby: un regreso importante y varios argentinos en acción en Europa",
-      "description": "En el último fin de semana del 2026 los jugadores de los Pumas tuvieron protagonismo en Francia e Inglaterra",
-      "link": "https://www.lanacion.com.ar/deportes/rugby/boxing-day-en-el-rugby-un-regreso-importante-y-varios-argentinos-en-accion-en-europa-nid28122026/",
-      "publishedAt": "2026-12-28T18:22:02.000Z",
-      "imageUrl": "https://resizer.glanacion.com/resizer/v2/IXPBS2SOUVGYZLTF6L4HBQT4AU.png?auth=d929dba01cde9815463921fdc447cd7e6747c89a955cfc45641cfd2551ef3a6a&smart=true&width=905&height=1361",
       "source": "La Nación Deportes"
     }
   ]
